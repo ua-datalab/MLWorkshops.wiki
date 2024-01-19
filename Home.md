@@ -167,4 +167,4 @@ Created: 01-16-2023 (C. Lizárraga); Updated: 01-18-2024 (C. Lizárraga).
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu) [<img src="https://www.datascience.arizona.edu/sites/default/files/styles/az_square/public/2023-09/UADLSquareLogo.png" width=256>](https://www.datascience.arizona.edu/education/uarizona-data-lab)
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu) 
