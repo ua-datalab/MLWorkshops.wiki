@@ -1,0 +1,68 @@
+## Unsupervised Machine Learning
+
+## Sciki-Learn: Dimensionality Reduction
+
+<img src="https://i.stack.imgur.com/bDFtz.png" width=640>
+
+***
+
+
+[Unsupervised machine learning](https://en.wikipedia.org/wiki/Unsupervised_learning) [dimensionality reduction](https://en.wikipedia.org/wiki/Dimensionality_reduction) is a technique that reduces the number of dimensions in a dataset without the need for labels, and can be useful for [visualization](https://en.wikipedia.org/wiki/Data_and_information_visualization), [data compression](https://en.wikipedia.org/wiki/Data_compression), and [machine learning](https://en.wikipedia.org/wiki/Machine_learning).
+
+***
+
+Some of the most popular [dimensionality reduction algorithms](https://scikit-learn.org/stable/modules/decomposition.html#decompositions) included in [scikit-learn](https://scikit-learn.org/stable/index.html) are:
+
+* [Principal component analysis (PCA)](https://scikit-learn.org/stable/modules/decomposition.html#principal-component-analysis-pca) is a linear dimensionality reduction algorithm that projects data points onto a lower-dimensional subspace that preserves as much of the variance of the data as possible.
+* [Linear and Quadratic discriminant analysis (LDA)](https://scikit-learn.org/stable/modules/lda_qda.html) is a supervised dimensionality reduction algorithm that projects data points onto a lower-dimensional subspace that separates different classes of data as well as possible.
+
+* [Kernel PCA (KPCA)](https://scikit-learn.org/stable/modules/decomposition.html#kernel-principal-component-analysis-kpca) is a nonlinear dimensionality reduction algorithm that projects data points onto a lower-dimensional subspace using a kernel function.
+Sparse principal component analysis (SPCA) is a dimensionality reduction algorithm that preserves the sparsity of the data while reducing its dimensionality.
+* [Nonnegative matrix factorization (NMF)](https://scikit-learn.org/stable/modules/decomposition.html#non-negative-matrix-factorization-nmf-or-nnmf) is a dimensionality reduction algorithm that decomposes a data matrix into a nonnegative basis matrix and a coefficient matrix.
+
+
+The choice of which algorithm to use depends on the specific application. For example, PCA is a good choice for applications where the data is linearly correlated, while LDA is a good choice for applications where the data is not linearly correlated.
+
+***
+
+To use scikit-learn for dimensionality reduction, import libraries, load data, choose an algorithm, fit it to the data, transform the data, and evaluate the results.
+
+For example: 
+```
+import numpy as np
+from sklearn.decomposition import PCA
+
+# Load the data
+data = np.loadtxt('data.csv', delimiter=',')
+
+# Choose a dimensionality reduction algorithm
+pca = PCA(n_components=2)
+
+# Fit the algorithm to the data
+pca.fit(data)
+
+# Transform the data
+reduced_data = pca.transform(data)
+
+# Evaluate the results
+print('The explained variance ratio is:', pca.explained_variance_ratio_)
+```
+
+***
+
+## References
+
+* [Scikit-Learn Dimensionality Reduction Documentation](https://scikit-learn.org/stable/modules/decomposition.html#decompositions)
+* [Introduction to Machine Learning with Scikit-Learn](https://carpentries-incubator.github.io/machine-learning-novice-sklearn/index.html). Carpentries lesson. 
+* [6 Dimensionality Reduction Algorithms With Python](https://machinelearningmastery.com/dimensionality-reduction-algorithms-with-python/). Jason Brownlee. Machine Learning Mastery.
+
+***
+
+Created: 04/23/2023 (C. Lizárraga); 
+Last update: 01/19/2024 (C. Lizárraga)
+
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://datascience.arizona.edu)
+
