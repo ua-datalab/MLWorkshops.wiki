@@ -128,7 +128,7 @@ These are just a small list of the many machine learning algorithms that are ava
 
 The [Scikit-learn library](https://scikit-learn.org/stable/) includes a collection of algorithms in Python for building [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning) models that are used to make predictions. 
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Scikit-learn_machine_learning_decision_tree.png/800px-Scikit-learn_machine_learning_decision_tree.png" width=840>
+<img src="https://i.stack.imgur.com/hjl7P.png" width=900>
 
 Classical Machine Learning refers to three paradigms of learning processes: [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning), [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning) and [Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning). 
 
