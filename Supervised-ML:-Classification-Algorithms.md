@@ -233,6 +233,7 @@ print(paste("F1 Score:", f1Score))
 * [Scikit-learn cheat sheet: methods for classification & regression](https://www.educative.io/blog/scikit-learn-cheat-sheet-classification-regression-methods). Aman Anand.
 * [10 Classification Methods from Scikit-learn we should know](https://cprosenjit.medium.com/10-classification-methods-from-scikit-learn-we-should-know-40c03ab8b077). Prosenjit Chakraborty.
 * [Top 6 Machine Learning Algorithms for Classification](https://towardsdatascience.com/top-machine-learning-algorithms-for-classification-2197870ff501). Destin Gong. Towards Data Science, Medium.
+* [How to explain the ROC curve and ROC AUC score?](https://www.evidentlyai.com/classification-metrics/explain-roc-curve)
 
 ***
 
