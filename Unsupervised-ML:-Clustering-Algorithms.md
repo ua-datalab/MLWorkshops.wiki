@@ -34,6 +34,9 @@ The goal of clustering is to identify groups of data points that are similar to 
 
 * [Spectral clustering](https://en.wikipedia.org/wiki/Spectral_clustering): This algorithm uses the eigenvectors of the similarity matrix to cluster data points, and it can handle non-linearly separable data. This algorithm is useful for community detection in social networks, image segmentation, and object recognition. For example, in object recognition, the algorithm can group pixels that belong to the same object, making it easier to identify and track objects in videos.
 
+The present version of SpectralClustering requires the number of clusters to be specified in advance. It works well for a small number of clusters but is not advised for many clusters.
+
+<img src="https://scikit-learn.org/stable/_images/sphx_glr_plot_segmentation_toy_001.png" width=480>
 
 * [Gaussian mixture models (GMM)](https://en.wikipedia.org/wiki/Mixture_model#Gaussian_mixture_model): This algorithm models the data as a mixture of Gaussian distributions, and it can be used for density estimation and clustering. This algorithm is useful for image segmentation, speech recognition, and clustering of financial data. For example, in financial data clustering, the algorithm can identify groups of stocks with similar characteristics, which can help investors make more informed decisions.
 
