@@ -16,7 +16,7 @@ The goal of clustering is to identify groups of data points that are similar to 
 
 * [K-means](https://en.wikipedia.org/wiki/K-means_clustering): This is a widely used algorithm for clustering that aims to partition data into K clusters, where the user specifies K. This algorithm is widely used for image compression, market segmentation, and customer segmentation. For example, in image compression, the algorithm groups similar pixels together and represents them with the same color, reducing the number of colors needed to represent the image.
 
-<img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/K-means_convergence.gif" width=480>
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/K-means_convergence.gif" width=400>
 
 * [Mean Shift](https://en.wikipedia.org/wiki/Mean_shift): This algorithm is similar to K-Means, but it does not require the user to specify the number of clusters. It starts with an initial estimate of the cluster centers and shifts the centers toward the densest areas of the data.
 
@@ -25,6 +25,8 @@ The goal of clustering is to identify groups of data points that are similar to 
 * [DBSCAN](https://en.wikipedia.org/wiki/DBSCAN): This algorithm groups together data points that are closely packed together, and it can detect outliers that do not belong to any cluster. This algorithm is useful for anomaly detection, fraud detection, and outlier detection. For example, in fraud detection, the algorithm can identify transactions that are significantly different from other transactions and are therefore more likely to be fraudulent.
 
 * The [OPTICS](https://en.wikipedia.org/wiki/OPTICS_algorithm): This algorithm shares many similarities with the [DBSCAN](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.DBSCAN.html#sklearn.cluster.DBSCAN) algorithm and can be considered a generalization of DBSCAN that relaxes the _eps_ (density threshold parameter) requirement from a single value to a value range. One example of an application of the OPTICS clustering algorithm is in spatial data analysis. Spatial data analysis involves analyzing data with a geographical component, such as data collected from GPS devices or satellite imagery. In this context, the OPTICS algorithm can be used to identify clusters of data points close to each other in space.
+
+<img src="https://scikit-learn.org/stable/_images/sphx_glr_plot_optics_001.png" width=640>
 
 * [Spectral clustering](https://en.wikipedia.org/wiki/Spectral_clustering): This algorithm uses the eigenvectors of the similarity matrix to cluster data points, and it can handle non-linearly separable data. This algorithm is useful for community detection in social networks, image segmentation, and object recognition. For example, in object recognition, the algorithm can group pixels that belong to the same object, making it easier to identify and track objects in videos.
 
