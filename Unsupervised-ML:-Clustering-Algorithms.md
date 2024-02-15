@@ -16,6 +16,8 @@ The goal of clustering is to identify groups of data points that are similar to 
 
 * [K-means](https://en.wikipedia.org/wiki/K-means_clustering): This is a widely used algorithm for clustering that aims to partition data into K clusters, where the user specifies K. This algorithm is widely used for image compression, market segmentation, and customer segmentation. For example, in image compression, the algorithm groups similar pixels together and represents them with the same color, reducing the number of colors needed to represent the image.
 
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/ea/K-means_convergence.gif" width=480>
+
 * [Mean Shift](https://en.wikipedia.org/wiki/Mean_shift): This algorithm is similar to K-Means, but it does not require the user to specify the number of clusters. It starts with an initial estimate of the cluster centers and shifts the centers toward the densest areas of the data.
 
 * [Hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering): This algorithm builds a hierarchy of clusters by either merging smaller clusters or dividing larger ones. It can be agglomerative or divisive. This algorithm is useful for gene expression analysis, document clustering, and image segmentation. For example, in gene expression analysis, the algorithm can be used to group genes based on their expression patterns, which can help identify patterns and relationships among genes.
