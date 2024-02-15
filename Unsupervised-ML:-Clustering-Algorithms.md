@@ -22,7 +22,11 @@ The goal of clustering is to identify groups of data points that are similar to 
 
 * [Hierarchical clustering](https://en.wikipedia.org/wiki/Hierarchical_clustering): This algorithm builds a hierarchy of clusters by either merging smaller clusters or dividing larger ones. It can be agglomerative or divisive. This algorithm is useful for gene expression analysis, document clustering, and image segmentation. For example, in gene expression analysis, the algorithm can be used to group genes based on their expression patterns, which can help identify patterns and relationships among genes.
 
+<img src="https://scikit-learn.org/stable/_images/sphx_glr_plot_agglomerative_dendrogram_001.png" width=480>
+
 * [DBSCAN](https://en.wikipedia.org/wiki/DBSCAN): This algorithm groups together data points that are closely packed together, and it can detect outliers that do not belong to any cluster. This algorithm is useful for anomaly detection, fraud detection, and outlier detection. For example, in fraud detection, the algorithm can identify transactions that are significantly different from other transactions and are therefore more likely to be fraudulent.
+
+<img src="https://scikit-learn.org/stable/_images/sphx_glr_plot_dbscan_002.png" width=480>
 
 * The [OPTICS](https://en.wikipedia.org/wiki/OPTICS_algorithm): This algorithm shares many similarities with the [DBSCAN](https://scikit-learn.org/stable/modules/generated/sklearn.cluster.DBSCAN.html#sklearn.cluster.DBSCAN) algorithm and can be considered a generalization of DBSCAN that relaxes the _eps_ (density threshold parameter) requirement from a single value to a value range. One example of an application of the OPTICS clustering algorithm is in spatial data analysis. Spatial data analysis involves analyzing data with a geographical component, such as data collected from GPS devices or satellite imagery. In this context, the OPTICS algorithm can be used to identify clusters of data points close to each other in space.
 
