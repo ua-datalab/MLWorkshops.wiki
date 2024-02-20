@@ -1,6 +1,12 @@
 
 ## Bagging, Boosting, and Stacking in Classical Machine Learning
 
+<img src="https://images.unsplash.com/photo-1566773573428-f1ee05187c1c?q=80&w=2770&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=840>
+
+(Image credit: [Omar Flores, Unsplash.com](https://unsplash.com/photos/a-row-of-lego-star-wars-stormtroopers-_ryfSBc4Z6I))
+
+***
+
 Bagging, boosting, and stacking are ensemble learning techniques in machine learning that combine the predictions of multiple base models to improve the overall performance compared to a single model. 
 
 However, they achieve this goal through different approaches:
