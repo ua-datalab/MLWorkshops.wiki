@@ -11,14 +11,23 @@ Bagging, boosting, and stacking are ensemble learning techniques in machine lear
 
 However, they achieve this goal through different approaches:
 
-**1. Bagging (Bootstrap Aggregating):**
+**1. [Bagging (Bootstrap Aggregating)](https://en.wikipedia.org/wiki/Bootstrap_aggregating):**
 
-* **Goal:** Reduce the variance of the model.
+* **Goal:** Reduce the [variance](https://en.wikipedia.org/wiki/Variance) of the model.
 * **Method:**
-    * Creates multiple subsets of the training data with replacement (bootstrap sampling).
+    * Creates multiple subsets of the training data with replacement ([bootstrap sampling](https://en.wikipedia.org/wiki/Bootstrapping_(statistics))).
     * Trains multiple models (usually the same type, called "weak learners") on each subset independently.
-    * Combines the predictions of all models using simple averaging (regression) or majority vote (classification).
-* **Scikit-learn example:**
+    * Combines the predictions of all models using simple averaging ([regression](https://en.wikipedia.org/wiki/Regression_analysis)) or majority vote ([classification](https://en.wikipedia.org/wiki/Statistical_classification)).
+
+There is a collection of model base algorithms that can be used for bagging:
+
+* [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree): Bagging is most commonly used with decision trees because they are prone to high variance. By training multiple decision trees on different data subsets, bagging reduces the overall variance and improves the model's robustness. This combination is a [Random Forest](https://en.wikipedia.org/wiki/Random_forest), a powerful and popular ensemble learning method.
+* [K-Nearest Neighbors (KNN)](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm): Bagging can also be beneficial for KNN as it can help reduce the sensitivity to noisy data points and improve the overall performance.
+* [Support Vector Machines (SVM)](https://en.wikipedia.org/wiki/Support_vector_machine): While less common, bagging can also be applied to SVMs, particularly for multi-class classification problems.
+
+It's important to remember that bagging is not limited to these specific algorithms. Any machine learning algorithm can be used within the bagging framework, as long as it can be trained independently on different data subsets. However, the effectiveness of bagging will depend on the characteristics of the chosen algorithm and the specific problem being addressed.
+
+**Scikit-learn example, using [BaggingClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.BaggingClassifier.html)**:
 
 ```python
 from sklearn.ensemble import BaggingClassifier
@@ -37,7 +46,9 @@ bagging_model.fit(X_train, y_train)
 predictions = bagging_model.predict(X_test)
 ```
 
-**2. Boosting:**
+Similarly, there is a [BaggingRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.BaggingRegressor.html#sklearn.ensemble.BaggingRegressor), which is an ensemble meta-estimator that fits base regressors each on random subsets of the original dataset and then aggregate their predictions (either by voting or by averaging) to form a final prediction. ([See example](https://scikit-learn.org/stable/auto_examples/ensemble/plot_bias_variance.html#sphx-glr-auto-examples-ensemble-plot-bias-variance-py)).
+
+**2. [Boosting](https://en.wikipedia.org/wiki/Boosting_(machine_learning)):**
 
 * **Goal:** Reduce bias of the model.
 * **Method:**
@@ -45,7 +56,15 @@ predictions = bagging_model.predict(X_test)
     * Each subsequent model focuses on the data points the previous models misclassified.
     * Assigns higher weights to misclassified points in the training data for the next model.
     * Combines the predictions of all models using a weighted sum (regression) or weighted vote (classification).
-* **Scikit-learn example:**
+
+Common Base Models in Boosting:
+
+* [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree_learning): Similar to bagging, decision trees are popular choices for boosting due to their high bias and low variance. Commonly used algorithms include [AdaBoost](https://scikit-learn.org/stable/modules/ensemble.html#adaboost) and [Gradient Boosting](https://scikit-learn.org/stable/modules/ensemble.html#gradient-boosted-trees).
+* [Linear Regression](https://en.wikipedia.org/wiki/Linear_regression): Boosting can also be applied to linear models like linear regression, often referred to as [Lasso regression](https://en.wikipedia.org/wiki/Lasso_(statistics)) or [Elastic Net](https://en.wikipedia.org/wiki/Lasso_(statistics)#Elastic_net), which can improve [sparsity](https://en.wikipedia.org/wiki/Sparse_matrix) and reduce [overfitting](https://en.wikipedia.org/wiki/Overfitting).
+* [Support Vector Machines (SVM)](https://en.wikipedia.org/wiki/Support_vector_machine): Boosting can be used with SVMs, particularly for multi-class classification problems, to improve overall [accuracy](https://en.wikipedia.org/wiki/Accuracy_and_precision) and [robustness](https://en.wikipedia.org/wiki/Robustness).
+
+
+* **Scikit-learn example of [AdaBoostClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostClassifier.html#):**
 
 ```python
 from sklearn.ensemble import AdaBoostClassifier
@@ -62,6 +81,8 @@ boosting_model.fit(X_train, y_train)
 # Make predictions using the ensemble
 predictions = boosting_model.predict(X_test)
 ```
+There is the corresponding [AdaBoostRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostRegressor.html#), that begins by fitting a regressor on the original dataset and then fits additional copies of the regressor on the same dataset but where the weights of instances are adjusted according to the error of the current prediction. ([See example](https://scikit-learn.org/stable/auto_examples/ensemble/plot_adaboost_regression.html#sphx-glr-auto-examples-ensemble-plot-adaboost-regression-py)).
+
 
 **3. Stacking:**
 
