@@ -134,6 +134,9 @@ Correspondingly, there is a [Voting Regressor](https://scikit-learn.org/stable/m
   
 
 Choosing between bagging, boosting, or stacking depends on the specific problem and the characteristics of the base learner. Generally, bagging is preferred for high-variance learners, boosting is better suited for high-bias learners, and stacking is a better method to increase accuracy.
+***
+
+**[See Jupyter Notebook Example for Decision Trees and Ensemble Learning](https://github.com/clizarraga-UAD7/ML-Notebooks/blob/main/DecisionTrees_EnsembleLearning.ipynb)**
 
 ***
 
