@@ -48,6 +48,8 @@ predictions = bagging_model.predict(X_test)
 
 Similarly, there is a [BaggingRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.BaggingRegressor.html#sklearn.ensemble.BaggingRegressor), which is an ensemble meta-estimator that fits base regressors each on random subsets of the original dataset and then aggregate their predictions (either by voting or by averaging) to form a final prediction. ([See example](https://scikit-learn.org/stable/auto_examples/ensemble/plot_bias_variance.html#sphx-glr-auto-examples-ensemble-plot-bias-variance-py)).
 
+***
+
 **2. [Boosting](https://en.wikipedia.org/wiki/Boosting_(machine_learning)):**
 
 * **Goal:** Reduce bias of the model.
@@ -83,6 +85,7 @@ predictions = boosting_model.predict(X_test)
 ```
 There is the corresponding [AdaBoostRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostRegressor.html#), that begins by fitting a regressor on the original dataset and then fits additional copies of the regressor on the same dataset but where the weights of instances are adjusted according to the error of the current prediction. ([See example](https://scikit-learn.org/stable/auto_examples/ensemble/plot_adaboost_regression.html#sphx-glr-auto-examples-ensemble-plot-adaboost-regression-py)).
 
+***
 
 **3. [Stacking](https://en.wikipedia.org/wiki/Ensemble_learning#Stacking):**
 
