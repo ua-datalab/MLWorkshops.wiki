@@ -7,7 +7,7 @@
 
 ***
 
-Bagging, boosting, and stacking are ensemble learning techniques in machine learning that combine the predictions of multiple base models to improve the overall performance compared to a single model. 
+[Bagging, boosting, and stacking](https://scikit-learn.org/stable/modules/ensemble.html#) are ensemble learning techniques in machine learning that combine the predictions of multiple base models to improve the overall performance compared to a single model. 
 
 However, they achieve this goal through different approaches:
 
@@ -64,7 +64,7 @@ Common Base Models in Boosting:
 * [Support Vector Machines (SVM)](https://en.wikipedia.org/wiki/Support_vector_machine): Boosting can be used with SVMs, particularly for multi-class classification problems, to improve overall [accuracy](https://en.wikipedia.org/wiki/Accuracy_and_precision) and [robustness](https://en.wikipedia.org/wiki/Robustness).
 
 
-* **Scikit-learn example of [AdaBoostClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostClassifier.html#):**
+**Scikit-learn example of [AdaBoostClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostClassifier.html#):**
 
 ```python
 from sklearn.ensemble import AdaBoostClassifier
@@ -84,13 +84,21 @@ predictions = boosting_model.predict(X_test)
 There is the corresponding [AdaBoostRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostRegressor.html#), that begins by fitting a regressor on the original dataset and then fits additional copies of the regressor on the same dataset but where the weights of instances are adjusted according to the error of the current prediction. ([See example](https://scikit-learn.org/stable/auto_examples/ensemble/plot_adaboost_regression.html#sphx-glr-auto-examples-ensemble-plot-adaboost-regression-py)).
 
 
-**3. Stacking:**
+**3. [Stacking](https://en.wikipedia.org/wiki/Ensemble_learning#Stacking):**
 
 * **Goal:** Improve accuracy.
 * **Method:**
    * Utilizes diverse base models for heterogeneity and potentially better generalization. 
    * Introduces an additional model to learn from the base model predictions. 
-* **Scikit-learn example:**
+
+Common base models for stacking:
+
+* [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree): Popular due to their low bias and ability to handle complex relationships.
+* [Support Vector Machines (SVMs)](https://en.wikipedia.org/wiki/Support_vector_machine): Effective for high-dimensional data and certain types of classification problems.
+* [K-Nearest Neighbors (KNN)](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm): This can be useful for capturing local patterns in the data.
+* [Neural Networks](https://en.wikipedia.org/wiki/Neural_network_(machine_learning)): Powerful models that can learn complex non-linear relationships.
+
+**Scikit-learn example of [Voting Classifier](https://scikit-learn.org/stable/modules/ensemble.html#voting-classifier):**
 ```
 from sklearn.ensemble import VotingClassifier
 
@@ -107,6 +115,9 @@ ensemble.fit(X_train, y_train)
 # Make predictions
 y_pred = ensemble.predict(X_test)
 ```
+Correspondingly, there is a [Voting Regressor](https://scikit-learn.org/stable/modules/ensemble.html#voting-regressor), which combines conceptually different machine learning regressors and returns the average predicted values.
+
+[Stacked generalization](https://scikit-learn.org/stable/modules/ensemble.html#stacked-generalization) is a method for combining estimators to reduce their biases. The [StackingClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.StackingClassifier.html#sklearn.ensemble.StackingClassifier) and [StackingRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.StackingRegressor.html#sklearn.ensemble.StackingRegressor) provide such strategies which can be applied to classification and regression problems.
 
 **Key differences:**
 
