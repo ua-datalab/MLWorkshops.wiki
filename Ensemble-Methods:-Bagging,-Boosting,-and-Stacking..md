@@ -11,7 +11,7 @@
 
 However, they achieve this goal through different approaches:
 
-**1. [Bagging (Bootstrap Aggregating)](https://en.wikipedia.org/wiki/Bootstrap_aggregating):**
+:one: **[Bagging (Bootstrap Aggregating)](https://en.wikipedia.org/wiki/Bootstrap_aggregating):**
 
 * **Goal:** Reduce the [variance](https://en.wikipedia.org/wiki/Variance) of the model.
 * **Method:**
@@ -50,7 +50,7 @@ Similarly, there is a [BaggingRegressor](https://scikit-learn.org/stable/modules
 
 ***
 
-**2. [Boosting](https://en.wikipedia.org/wiki/Boosting_(machine_learning)):**
+:two: **[Boosting](https://en.wikipedia.org/wiki/Boosting_(machine_learning)):**
 
 * **Goal:** Reduce bias of the model.
 * **Method:**
@@ -87,7 +87,7 @@ There is the corresponding [AdaBoostRegressor](https://scikit-learn.org/stable/m
 
 ***
 
-**3. [Stacking](https://en.wikipedia.org/wiki/Ensemble_learning#Stacking):**
+:three: **[Stacking](https://en.wikipedia.org/wiki/Ensemble_learning#Stacking):**
 
 * **Goal:** Improve accuracy.
 * **Method:**
@@ -122,6 +122,8 @@ Correspondingly, there is a [Voting Regressor](https://scikit-learn.org/stable/m
 
 [Stacked generalization](https://scikit-learn.org/stable/modules/ensemble.html#stacked-generalization) is a method for combining estimators to reduce their biases. The [StackingClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.StackingClassifier.html#sklearn.ensemble.StackingClassifier) and [StackingRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.StackingRegressor.html#sklearn.ensemble.StackingRegressor) provide such strategies which can be applied to classification and regression problems.
 
+***
+
 **Key differences:**
 
 | Feature | Bagging | Boosting | Stacking |
@@ -134,9 +136,10 @@ Correspondingly, there is a [Voting Regressor](https://scikit-learn.org/stable/m
   
 
 Choosing between bagging, boosting, or stacking depends on the specific problem and the characteristics of the base learner. Generally, bagging is preferred for high-variance learners, boosting is better suited for high-bias learners, and stacking is a better method to increase accuracy.
+
 ***
 
-**[See Jupyter Notebook Example for Decision Trees and Ensemble Learning](https://github.com/clizarraga-UAD7/ML-Notebooks/blob/main/DecisionTrees_EnsembleLearning.ipynb)**
+:link: :notebook_with_decorative_cover: **[See Jupyter Notebook Example for Decision Trees and Ensemble Learning](https://github.com/clizarraga-UAD7/ML-Notebooks/blob/main/DecisionTrees_EnsembleLearning.ipynb)**
 
 ***
 
