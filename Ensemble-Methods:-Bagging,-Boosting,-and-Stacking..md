@@ -139,7 +139,7 @@ Choosing between bagging, boosting, or stacking depends on the specific problem 
 
 ***
 
-:link: :notebook_with_decorative_cover: **[See Jupyter Notebook Example for Decision Trees and Ensemble Learning](https://github.com/clizarraga-UAD7/ML-Notebooks/blob/main/DecisionTrees_EnsembleLearning.ipynb)**
+:link: :notebook_with_decorative_cover: **[See Jupyter Notebook Example for Decision Trees and Ensemble Learning](https://github.com/ua-datalab/MLWorkshops/blob/main/Ensemble_Methods/DecisionTrees_EnsembleLearning.ipynb)**
 
 ***
 
