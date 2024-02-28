@@ -65,7 +65,7 @@ Using Scikit-learn clustering algorithms:
 
 ***
 
-[**Please see Jupyter Notebook Example**](https://github.com/clizarraga-UAD7/ML-Notebooks/blob/main/MLClusteringAlgorithms.ipynb)
+[**Please see Jupyter Notebook Example**](https://github.com/ua-datalab/MLWorkshops/blob/main/Clustering_Algorithms/MLClusteringAlgorithms.ipynb)
 
 ***
 ### Cluster metrics
