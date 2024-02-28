@@ -682,9 +682,9 @@ print(rsearch.best_score_)
 
 ### Jupyter Notebook Examples
 
-1. [Overview of ML Algorithms](https://github.com/clizarraga-UAD7/Notebooks/blob/main/OverviewMLAlgorithms.ipynb)
+1. [Overview of ML Algorithms](https://github.com/ua-datalab/MLWorkshops/blob/main/Overview_ML_Algorithms/OverviewMLAlgorithms.ipynb)
 
-2. [Introduction to Unsupervised Learning](https://github.com/clizarraga-UAD7/Notebooks/blob/main/Intro_UnsupervisedLearning.ipynb)
+2. [Introduction to Unsupervised Learning](https://github.com/ua-datalab/MLWorkshops/blob/main/Overview_ML_Algorithms/Intro_UnsupervisedLearning.ipynb)
 
 ***
 
