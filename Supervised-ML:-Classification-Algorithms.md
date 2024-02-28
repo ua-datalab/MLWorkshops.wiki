@@ -111,7 +111,7 @@ The _scikit-learn_ library includes a [large collection of classification metric
 
 ### Jupyter Notebook Example
 
-Please open this [Notebook in Google Colab](https://github.com/clizarraga-UAD7/ML-Notebooks/blob/main/MLClassificationAlgorithms.ipynb).
+Please open this [Notebook in Google Colab](https://github.com/ua-datalab/MLWorkshops/blob/main/Classification_Algorithms/MLClassificationAlgorithms.ipynb).
 
 ***
 
