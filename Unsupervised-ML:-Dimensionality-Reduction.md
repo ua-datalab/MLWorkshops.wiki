@@ -58,6 +58,9 @@ print('The explained variance ratio is:', pca.explained_variance_ratio_)
 
 ***
 
+[**Please see Jupyter Notebook Example**](https://github.com/ua-datalab/MLWorkshops/blob/main/Dimensionality_Reduction/Dimensionality_Reduction.ipynb)
+
+***
 Created: 04/23/2023 (C. Lizárraga); 
 Last update: 01/19/2024 (C. Lizárraga)
 
