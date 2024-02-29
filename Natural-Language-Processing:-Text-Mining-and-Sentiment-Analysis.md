@@ -1,7 +1,7 @@
 ## Natural Language Processing Basics with SpaCy
 
 ***
-### :notebook: https://github.com/ua-datalab/Workshops/wiki/Natural-Language-Processing-Basics-with-spaCy
+### :notebook: https://github.com/ua-datalab/MLWorkshops/wiki/Natural-Language-Processing-Basics-with-spaCy
 
 ### 💻 [Google Colab](https://github.com/ua-datalab/MLWorkshops/blob/main/Natural_Language_Processing_Text_Mining_and_Sentiment_Analysis/Natural_Language_Processing_Text_Mining_and_Sentiment_Analysis.ipynb)
 
