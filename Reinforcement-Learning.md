@@ -1,6 +1,7 @@
 
 <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?q=80&w=2622&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width=640>
 
+(Image credit: [Element5 Digital, Unspash.com](https://unsplash.com/@element5digital))
 ***
 
 - Reinforcement learning is a branch of machine learning that focuses on finding the best possible behavior or path in a given situation to maximize rewards.
