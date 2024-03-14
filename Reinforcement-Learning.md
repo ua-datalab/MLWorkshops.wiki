@@ -76,7 +76,7 @@ Let's break down the key concepts:
 
 ***
 
-📔 [**See Jupyter Notebook with Examples**](https://github.com/ua-datalab/MLWorkshops/blob/main/ReinforcementLearning/RL_Examples.ipynb)
+📔 [**See Jupyter Notebook with Examples**](https://github.com/uadatalab/MLWorkshops/blob/main/ReinforcementLearning/RL_Examples.ipynb)
 
 ***
 
