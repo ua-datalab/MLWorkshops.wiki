@@ -9,6 +9,26 @@
 - Unlike [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning), reinforcement learning does not have a training dataset with correct answers. Instead, the reinforcement agent learns from its own experience and trial and error.
 - It uses algorithms to learn from outcomes and make decisions based on feedback, making it suitable for automated systems that need to make numerous small decisions without human guidance.
 
+
+What makes reinforcement learning different from other machine learning paradigms?
+* There is no supervisor, only a reward signal
+* Feedback is delayed, not instantaneous
+* Time matters (sequential, non-independent identical distributions data)
+* Agent’s actions affect the subsequent data it receives
+
+**Rewards**:
+* A reward $R_t$ is a scalar feedback signal.
+* Indicates how well the agent is doing at step $t$.
+* The agent’s job is to maximize cumulative reward
+
+Reinforcement learning is based on the reward hypothesis:
+
+
+_Reward Hypothesis_
+```
+All goals can be described by the maximization of the expected cumulative reward.
+```
+
 ***
 
 ### Example
@@ -52,7 +72,7 @@ a breakdown of key concepts:
 ## References
 
 * [Introduction to Reinforcement Learning](https://www.davidsilver.uk/teaching/). David Silver.
-* [Algorithms for Reinforcement Learning](https://www.ualberta.ca/~szepesva/papers/RLAlgsInMDPs.pdf)
+* [Algorithms for Reinforcement Learning](https://www.ualberta.ca/~szepesva/papers/RLAlgsInMDPs.pdf). Csaba Szepesvári.
 
 ***
 
