@@ -41,11 +41,10 @@ In RL, we assume the environment's state follows the [Markov property](https://e
 
 In contrast to [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning), the agent isn't given training examples and doesn't know the correct action. Unlike [unsupervised learning](https://en.wikipedia.org/wiki/Unsupervised_learning), its goal isn't to find structure in the input but to maximize long-term rewards and minimize punishments.
 
-[**Play with Huggy**](https://huggingface.co/spaces/ThomasSimonini/Huggy)
 
 ### RL key concepts
 
-a breakdown of key concepts:
+Let's break down the key concepts:
 
 * _State_: The current situation the agent is in.
 * _Action_: What the agent does in response to the state.
@@ -60,6 +59,13 @@ a breakdown of key concepts:
 ## Deep Reinforcement Learning (DRL)
 
 [Deep reinforcement learning (DRL)](https://en.wikipedia.org/wiki/Deep_reinforcement_learning) is a subfield of [machine learning](https://en.wikipedia.org/wiki/Machine_learning) that merges reinforcement learning (RL) and [deep learning](https://en.wikipedia.org/wiki/Deep_learning). RL involves computational agents learning to make decisions through trial and error. Deep RL integrates deep learning, enabling agents to make decisions from unstructured data without manually engineering the [state space](https://en.wikipedia.org/wiki/State_space). These algorithms can process large inputs (like every pixel in a video game) to optimize an objective (like maximizing the game score). Deep RL has diverse applications, including [robotics](https://en.wikipedia.org/wiki/Robotics), [video games](https://en.wikipedia.org/wiki/Video_game), [natural language processing](https://en.wikipedia.org/wiki/Natural_language_processing), [computer vision](https://en.wikipedia.org/wiki/Computer_vision), education, transportation, finance, and [healthcare](https://en.wikipedia.org/wiki/Health_care). 
+
+***
+
+[<img src="https://huggingface.co/datasets/huggingface-deep-rl-course/course-images/resolve/main/en/notebooks/unit-bonus1/huggy-cover.jpeg" width=480>
+**Play with Huggy**](https://huggingface.co/spaces/ThomasSimonini/Huggy)
+
+***
 
 ### Examples of DRL
 * [AlphaGo Zero](https://deepmind.google/discover/blog/alphago-zero-starting-from-scratch/). AlphaGo Zero is a program developed by DeepMind that achieved superhuman ability to play the game Go, without relying on human game data for training.
