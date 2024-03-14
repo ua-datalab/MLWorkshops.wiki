@@ -66,6 +66,9 @@ a breakdown of key concepts:
 * [Data center cooling using model-predictive control](https://proceedings.neurips.cc/paper/2018/file/059fdcd96baeb75112f09fa1dcc740cc-Paper.pdf). Data centers, crucial to the digital revolution, handle data storage, transfer, and processing, accounting for ~1.5% of global energy use. If unchecked, this consumption will rise. However, in 2016, DeepMind and Google Research used reinforcement learning models to cut their data center's energy use by 40%.
 * [Controlling nuclear fusion plasma](https://www.nature.com/articles/s41586-021-04301-9). A recent (2022) and interesting application of RL is in controlling nuclear fusion plasma with the help of reinforcement learning. 
 
+***
+
+📔 [**See Jupyter Notebook with Examples**](https://github.com/ua-datalab/MLWorkshops/blob/main/ReinforcementLearning/RL_Examples.ipynb)
 
 ***
 
