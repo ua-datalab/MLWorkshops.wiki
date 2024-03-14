@@ -41,6 +41,8 @@ In RL, we assume the environment's state follows the [Markov property](https://e
 
 In contrast to [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning), the agent isn't given training examples and doesn't know the correct action. Unlike [unsupervised learning](https://en.wikipedia.org/wiki/Unsupervised_learning), its goal isn't to find structure in the input but to maximize long-term rewards and minimize punishments.
 
+[**Play with Huggy**](https://huggingface.co/spaces/ThomasSimonini/Huggy)
+
 ### RL key concepts
 
 a breakdown of key concepts:
