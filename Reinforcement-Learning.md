@@ -1,5 +1,5 @@
 
-<img src="https://github.com/ua-datalab/MLWorkshops/blob/main/images/ReinforcementL1.png?raw=true" width=640>
+<img src="https://github.com/ua-datalab/MLWorkshops/blob/main/images/ML_RL.png" width=640>
 
 (Image credit: [David Silver](https://www.davidsilver.uk/wp-content/uploads/2020/03/intro_RL.pdf))
 
@@ -51,7 +51,7 @@ a breakdown of key concepts:
 
 ## References
 
-* [Introduction to Reinforcement Learning](https://www.davidsilver.uk/wp-content/uploads/2020/03/intro_RL.pdf). David Silver.
+* [Introduction to Reinforcement Learning](https://www.davidsilver.uk/teaching/). David Silver.
 * [Algorithms for Reinforcement Learning](https://www.ualberta.ca/~szepesva/papers/RLAlgsInMDPs.pdf)
 
 ***
