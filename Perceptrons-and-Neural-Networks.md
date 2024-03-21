@@ -8,7 +8,7 @@ Biological motivation: whether or not a neuron in your brain fires depends on wh
 Perceptrons are linear classifiers that are capable of performing binary classification tasks, where the output is 0 or 1. All other binary classification tasks can be mapped onto this one: true/false, positive/negative, etc. In this example we use positive/1 and negative/0 interchangeably.
 
 ## Perceptron model
-We have some neuron, which takes as input the input/feature vector $\vec{x}$, an n-dimensional vector, and outputs a class prediction $y$. Each feature is weighted by a corresponding element of $\vec{w}$ of the same dimension. A bias $b$ is added to obtain the input to the threshold function, $a$. We can see that $a$ is simply a linear combination of the feature vector with a bias applied.
+We have a neuron which takes as input the input/feature vector $\vec{x}$, an n-dimensional vector, and outputs a class prediction $y$. Each feature is weighted by a corresponding element of $\vec{w}$ of the same dimension. A bias $b$ is added to obtain the input to the threshold function, $a$. We can see that $a$ is simply a linear combination of the feature vector with a bias applied.
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/perceptron.JPG)
 
@@ -54,34 +54,34 @@ It is possible to structure multiple perceptrons together to obtain a NAND gate,
 Another problem is that it is not clear what we are learning from the weights. Small perturbations in the weights either has no effect at all on the output, or completely flips the output from one class to another.
 
 # Neural Networks
-Increased flexibility. We can do classification, regression, dimensionality reduction, function approximation, and many more. Fundamental building block. It's known that multilayer feedforward networks are universal approximators.
+Neural networks extend the idea of perceptrons to use nonlinear activation functions and multiple layers. This allows us to perform classification, regression, dimensionality reduction, function approximation, and many more learning tasks. It's known that multilayer feedforward networks are [universal function approximators](https://en.wikipedia.org/wiki/Universal_approximation_theorem).
 
 Below is an example of a fully connected neural network with two hidden layers. It is called fully connected because each neuron in the hidden layer receives as input all of the outputs of the previous layer.
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/neural-network.JPG)
 
-Layer 1, known as the input layer, is still the n-dimensional $\vec{x}$. It is followed by two hidden layers, 2 and 3. The weights $\vec{w_{ij}}^{(k)}$ follow the convention where $i$ is the neuron on the previous layer it connects to, $j$ is the index of the next layer it connects to, and the superscript $(k)$ denotes which layer this weight is on. The final layer is the output layer, where the activations are collapsed into a single scalar.
+The input layer is the n-dimensional $\vec{x}$. It is fed through two hidden layers, 2 and 3. The weights $\vec{w_{ij}}^{(k)}$ follow the convention where $i$ is the neuron on the previous layer it connects to, $j$ is the neuron of the next layer it connects to, and the superscript $(k)$ denotes which layer this weight is on. The biases follow a similar convention: $b_j^{(k)}$. The final layer is the output layer, where the activations are collapsed into a single scalar, so this network performs a regression task.
 
-The network in this example has 44 learnable parameters: the first hidden layer has 15 weights, 3 biases, the second hidden layer has 15 weights and 5 biases, and the output layer has 5 weights and 1 bias. Modern neural networks have trillions of parameters to learn.
+In this example the network has 44 learnable parameters: the first hidden layer has 15 weights and 3 biases, the second hidden layer has 15 weights and 5 biases, and the output layer has 5 weights and 1 bias. Modern neural networks have trillions of parameters to learn.
 
-Two tasks, regression this is the real-valued output. Classification, this is a one-hot encoded vector that tells you which class it is.
+As stated, this network is designed for a regression task. For a classification task with three classes, the output would be a three dimensional $\vec{y}$, where $y_i$ would store the probability that the input $\vec{x}$ is class i. These probabilities can then be collapsed into a class prediction by performing a one hot encoding, which is simply setting the index of the highest probability in $\vec{y}$ to 1, and the remaining indices to 0.
 
 As the number of neurons in a hidden layer increases, the network is 'wider', and as the number of hidden layers increases, it becomes 'deeper'.
 
 ## Activation functions
-Instead of just applying the Heaviside function to each neuron, we can instead try some different activation functions. Because these are nonlinear activations, every layer performs some nonlinear transformation of the data, and we can learn very complicated functions or decision boundaries.
+Instead of applying the Heaviside function to each neuron, neural networks use a variety of different activation functions. Because these are nonlinear functions, every hidden layer in the network performs a nonlinear transformation of the data, which allows the neural network to learn very complicated functions/decision boundaries.
 
 Logistic/Sigmoid
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/sigmoid.JPG)
 
-squashing function, domain is all real numbers and maps to [0,1]. this means you can interpret this number as a probability, and it's useful in the last layer for that reason. For classification tasks, we could use these on the last layer and then one-hot encode the neuron with the highest value, or 'probability' that it is that class. Because it has a very small gradient for small or large x values, it can lead to slow learning (we will see that procedure in a moment).
+Also known as sigmoid. This is a squashing function, which means that the domain is the set of all real numbers and is mapped to the interval [0,1]. We can interpret this number as a probability. For classification tasks, we could use these on the last layer to obtain these pseudo-probabilities and then one-hot encode them to obtain the class prediction. Because it has a very small gradient when x is very small or very large, it can lead to slow learning.
 
 Rectified Linear Unit (ReLU)
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/relu.JPG)
 
-The gradient never drops off, so it doesn't have the same problem with slow learning exhibited by sigmoid or other activation functions like tanh.
+ReLU acts like a threshold due to its piecewise nature. For negative inputs, it sets the output to 0, and positive inputs cause the output to scale linearly. Because it is a linear function, the gradient is the same value for all positive values, so it doesn't have the same problem with slow learning exhibited by sigmoid or other activation functions like tanh.
 
 ## Training
 Randomly assign the weights and biases of the entire network to start. Then, we need to somehow learn the weights and biases that will perform well on our task.
