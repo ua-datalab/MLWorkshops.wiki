@@ -93,4 +93,17 @@ Intuition: whenever we update the parameters, move in the direction of greatest 
 if a neuron increases the probability of an incorrect prediction, turn down the weight of that edge
 if a neuron increases the probability of a correct prediction, turn up the weight of that edge
 
+Performing gradient descent means calculating the derivative of your loss/cost function and then you can take a step in the direction that minimizes it.
+
+[get a picture of a surface in 3d]
+[make the point that if you have an orange point in a sea of blue points, that point will probably nudge you in the wrong direction, so typically we do minibatch gradient descent rather than pure stochastic gradient descent]
+batch: the whole dataset, low variance, but can take a long time if you have a lot of data
+stochastic: individual
+minibatch: a compromise, less variance than stochastic, but dont need all the data like batch
+
+There are other optimization schemes as well (ADAM, ADA...)
+
+## Hyperparameters
+Weights and biases are parameters. There are other things you can tune that affect training and can affect accuracy, but aren't inside the neural network. These are hyper parameters. One example is learning rate which dictates how large of a step you take along the direction of the gradient. This can help smooth out the path that stochastic gradient descent takes. Too small and you learn slowly, too large and you overshoot local minima.
+
 
