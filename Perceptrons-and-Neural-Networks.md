@@ -7,7 +7,7 @@
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/neuron.webp)
 
-Biological motivation: whether or not a neuron in your brain fires depends on whether the connected neurons are firing, and the strength of those connections to the neighboring neurons. To implement this in a simple model, we can create a neuron that just implements some threshold function, and fires if the weighted input exceeds.
+Biological motivation: The success of a neuron's firing depends on the firing of connected neurons, and the strength of those connections to the other neighboring neurons. To implement this in a simple model, we can create a neuron that just implements some threshold function, and fires if the weighted input exceeds.
 
 # Perceptrons
 Perceptrons are linear classifiers that are capable of performing binary classification tasks, where the output is 0 or 1. All other binary classification tasks can be mapped onto this one: true/false, positive/negative, etc. In this example we use positive/1 and negative/0 interchangeably.
