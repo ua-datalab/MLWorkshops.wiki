@@ -2,13 +2,13 @@
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/neuron.webp)
 
-Biological motivation: whether or not a neuron in your brain fires depends on whether connected neurons are firing, and the strength of the connections with the neighboring neurons. So in a very simple model, we have a neuron that just implements some threshold function, and fires if the weighted input reaches a certain level.
+Biological motivation: whether or not a neuron in your brain fires depends on whether the connected neurons are firing, and the strength of those connections to the neighboring neurons. To implement this in a simple model, we can create a neuron that just implements some threshold function, and fires if the weighted input exceeds.
 
 # Perceptrons
-Linear classifier that are capable of performing binary classification: 0/1, true/false.
+Perceptrons are linear classifiers that are capable of performing binary classification tasks, where the output is 0 or 1. All other binary classification tasks can be mapped onto this one: true/false, positive/negative, etc. In this example we use positive/1 and negative/0 interchangeably.
 
 ## Perceptron model
-We have some neuron, which takes as input the input/feature vector $\vec{x}$, an n-dimensional vector, and outputs a class prediction $y$. Each feature is weighted by a corresponding element of $\vec{w}$. A bias $b$ is added to obtain the input to the threshold function, $a$. We can see that $a$ is simply a linear combination of the feature vector with a bias applied.
+We have some neuron, which takes as input the input/feature vector $\vec{x}$, an n-dimensional vector, and outputs a class prediction $y$. Each feature is weighted by a corresponding element of $\vec{w}$ of the same dimension. A bias $b$ is added to obtain the input to the threshold function, $a$. We can see that $a$ is simply a linear combination of the feature vector with a bias applied.
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/perceptron.JPG)
 
@@ -18,9 +18,9 @@ Equivalently, using vector notation:
 
 $$a = \vec{w}^T\vec{x} + b$$
 
-Once we have calculated y, we use the [Heaviside function](https://en.wikipedia.org/wiki/Heaviside_step_function) H as a threshold to calculate the class, either 0 or 1. Insufficiently large values of $a$ do not cause a positive class prediction. Note that any other binary classification problem can be mapped to this output.
+Once we have calculated $a$, we use the [Heaviside function](https://en.wikipedia.org/wiki/Heaviside_step_function) H as a threshold to calculate the class, either 0 or 1. Only positive values of $a$ cause a positive class prediction.
 
-Consider the geometric interpretation of the perceptron. Together, the weights and biases together form a hyperplane in n-dimensional space. We will look at a simpler example in two dimensions. The hyperplane, or decision boundary, is just a line and can be written with the implicit equation $\vec{w}^t\vec{x} - b = 0$. It separates the positive class predictions from the negative class predictions.
+For a moment, lets the geometric interpretation of the perceptron. Together, the weights and biases together form a hyperplane in n-dimensional space. We will look at a simple example in two dimensions. The hyperplane, or decision boundary, is just a line and can be written with the implicit equation $\vec{w}^t\vec{x} - b = 0$. It separates the positive class predictions from the negative class predictions.
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/perceptron-hyperplane.JPG)
 
@@ -30,8 +30,8 @@ $`\vec{w}^T = \begin{bmatrix} 1 & 1 \end{bmatrix}`$
 The bias can be computed by picking a point on the decision boundary:
 $`b = \vec{w}^T \vec{X} = \begin{bmatrix} 1 & 1 \end{bmatrix} \begin{bmatrix} 4 \\ 0 \end{bmatrix} = 4`$
 
-Lets work out the math when we query the point:
-$`\vec{X} = \begin{bmatrix} 4 \\ 2 \end{bmatrix}`$
+Lets work out the math when we query a point:
+$`\vec{x} = \begin{bmatrix} 4 \\ 2 \end{bmatrix}`$
 $`a = \begin{bmatrix} 1 & 1 \end{bmatrix} \begin{bmatrix} 4 \\ 2 \end{bmatrix} - 4 = 2`$
 
 And the Heaviside function predicts that this point will have a positive class label:
@@ -43,7 +43,7 @@ Rosenblatt, 1958
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/perceptron_algorithm.png)
 
 ## Linear separability and the XOR problem
-Notice that in the classification example, all of the positive/1 class training points fall on one side of the hyperplane, and all of the negative/0 class training points fall on the other. This means the dataset is linearly separable, that is there exists some $\vec{w}$ such that for all $(\vec{x}, y)$ pairs, $H(\vec{w}^Tx) = y$. In fact, the perceptron algorithm only converges if the data is linearly separable.
+Notice that in the classification example, all of the positive class training points fall on one side of the hyperplane, and all of the negative class training points fall on the other. This means the dataset is linearly separable. That is, there exists some $\vec{w}$ such that for all $(\vec{x}, y)$ pairs, $H(\vec{w}^Tx) = y$. In fact, the perceptron algorithm only converges if the data is linearly separable.
 
 One common and simple example of where a perceptron would fail is known as the XOR function. There is clearly no single line which can perfectly delineate the boundary between the positive and negative classes, and therefore the perceptron will never exit the training loop.
 
@@ -51,7 +51,7 @@ One common and simple example of where a perceptron would fail is known as the X
 
 It is possible to structure multiple perceptrons together to obtain a NAND gate, and NAND gates can be used to form any other logic gate. Thus, by cleverly hooking up multiple perceptrons together, we can build more interesting decision boundaries, but they are still collections of hyperplanes in space.
 
-Another problem is that it is not clear what we are learning from the weights. Small changes in the weights either has no effect at all on the output, or completely flips the output from one class to another.
+Another problem is that it is not clear what we are learning from the weights. Small perturbations in the weights either has no effect at all on the output, or completely flips the output from one class to another.
 
 # Neural Networks
 Increased flexibility. We can do classification, regression, dimensionality reduction, function approximation, and many more. Fundamental building block. It's known that multilayer feedforward networks are universal approximators.
