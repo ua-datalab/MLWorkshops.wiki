@@ -71,39 +71,43 @@ As the number of neurons in a hidden layer increases, the network is 'wider', an
 ## Activation functions
 Instead of applying the Heaviside function to each neuron, neural networks use a variety of different activation functions. Because these are nonlinear functions, every hidden layer in the network performs a nonlinear transformation of the data, which allows the neural network to learn very complicated functions/decision boundaries.
 
-Logistic/Sigmoid
+**Logistic/Sigmoid**
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/sigmoid.JPG)
 
 Also known as sigmoid. This is a squashing function, which means that the domain is the set of all real numbers and is mapped to the interval [0,1]. We can interpret this number as a probability. For classification tasks, we could use these on the last layer to obtain these pseudo-probabilities and then one-hot encode them to obtain the class prediction. Because it has a very small gradient when x is very small or very large, it can lead to slow learning.
 
-Rectified Linear Unit (ReLU)
+**Rectified Linear Unit (ReLU)**
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/relu.JPG)
 
 ReLU acts like a threshold due to its piecewise nature. For negative inputs, it sets the output to 0, and positive inputs cause the output to scale linearly. Because it is a linear function, the gradient is the same value for all positive values, so it doesn't have the same problem with slow learning exhibited by sigmoid or other activation functions like tanh.
 
 ## Training
-Randomly assign the weights and biases of the entire network to start. Then, we need to somehow learn the weights and biases that will perform well on our task.
+Randomly assign the weights and biases of the entire network to start. Then, we need to learn the weights and biases that perform well on our task.
 
-Cost function: the cost is a function of all of the learnable parameters, as these are what we can change in order to influence the network behavior. For a simple MNIST example, you can have 10k parameters, which means we are trying to do an optimization in an extremely high dimensional space!
+A loss function for an input expresses the error of our prediction in terms of the weights and the biases of the network. One example of a loss function is L2 loss: $\mathcal{L}(\textbf{W}, \vec{B}) = (y_{true} - y_{predicted})^2$. We want to minimize the loss over all of the training data:
 
-## Gradient descent
-Intuition: whenever we update the parameters, move in the direction of greatest improvement
-if a neuron increases the probability of an incorrect prediction, turn down the weight of that edge
-if a neuron increases the probability of a correct prediction, turn up the weight of that edge
+$$min_{\textbf{W}, \vec{B}} \sum_i \mathcal{L_i}(\textbf{W}, \vec{B})$$
 
-Performing gradient descent means calculating the derivative of your loss/cost function and then you can take a step in the direction that minimizes it.
+Even with our tiny neural network example, this amounts to a optimization problem in 44 dimensions. Even for small networks meant for classification of handwritten digits, we reach network sizes on the order of 10,000 parameters. The takeaway: to train neural networks, we need to solve an optimization problem in extremely high dimensional space!
 
-[get a picture of a surface in 3d]
-[make the point that if you have an orange point in a sea of blue points, that point will probably nudge you in the wrong direction, so typically we do minibatch gradient descent rather than pure stochastic gradient descent]
-batch: the whole dataset, low variance, but can take a long time if you have a lot of data
-stochastic: individual
-minibatch: a compromise, less variance than stochastic, but dont need all the data like batch
+![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/optimization.png)
 
-There are other optimization schemes as well (ADAM, ADA...)
+Credit: Jason Pacheco, CS480/580
+
+### Gradient descent
+In these high dimensional non-convex spaces, calculating the true global minimum is an intractable problem. Instead, we will use the gradient of the function to take steps towards a local minimum. The intuition behind this is that whenever we observe a new example and update the parameters, we want to tune the weights and biases to move in the direction of greatest improvement. If a neuron increases the probability of an incorrect prediction, turn down the weight of that edge. If a neuron increases the probability of a correct prediction, turn up the weight of that edge.
+
+![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/nn-with-fns.JPG)
+
+Note the functions in red, which show a 'closed form' of the network activations at each layer. To calculate the gradient at every layer, we can compute the derivative using the chain rule. Backpropagation is simply repeatedly applying the chain rule to the entire network, working backwards from the output to the input. This requires access to the derivative of the nonlinear activation functions.
+
+There are a few different ways to do this. In batch gradient descent, we compute the loss for the entire training dataset for each step of the gradient descent. This is computationally expensive if the dataset is very large. On the other hand, stochastic gradient descent performs a step of the gradient descent for every individual sample, the order of which are randomized before training begins. Mini-batch gradient strikes a balance between batch and stochastic gradient descent by splitting the training dataset into a set of smaller batches, smoothing out some of the variance induced by the stochastic nature of the process while keeping the computational burden much smaller than batch gradient descent.
+
+There are other optimization schemes as well, such as AdaGrad, ADAM. I found [this](https://www.ruder.io/optimizing-gradient-descent/) article to be a helpful overview.
 
 ## Hyperparameters
-Weights and biases are parameters. There are other things you can tune that affect training and can affect accuracy, but aren't inside the neural network. These are hyper parameters. One example is learning rate which dictates how large of a step you take along the direction of the gradient. This can help smooth out the path that stochastic gradient descent takes. Too small and you learn slowly, too large and you overshoot local minima.
+So far we have contained our discussion of training to tuning of the network. There are other things you can tune that affect training speed, network accuracy, etc. but aren't inside the neural network. These are known as hyper parameters. One example is learning rate which dictates how large of a step you take along the direction of the gradient during the gradient descent algorithm. If the learning rate is too small the network learns slowly, and if it is too large the network can fail to converge due to overshooting local minima in the optimization space.
 
 
