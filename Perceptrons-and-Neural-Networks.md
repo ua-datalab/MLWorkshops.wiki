@@ -1,3 +1,8 @@
+📓 used during the workshop:
+1. [Perceptron example](https://github.com/ua-datalab/MLWorkshops/blob/main/Perceptrons_and_Neural_Networks/Perceptron.ipynb)
+2. [XOR neural network example](https://github.com/ua-datalab/MLWorkshops/blob/main/Perceptrons_and_Neural_Networks/XOR.ipynb)
+3. [MNIST neural network example](https://github.com/ua-datalab/MLWorkshops/blob/main/Perceptrons_and_Neural_Networks/MNIST.ipynb)
+
 # Neurons
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/neuron.webp)
