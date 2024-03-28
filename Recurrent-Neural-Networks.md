@@ -19,7 +19,12 @@ Source for information and image: [How to implement an RNN (1/2) - Minimal examp
 
 
 # Use Cases
-RNNs are great for tasks that require a many-to-many, or many-to-one mapping. Such as classifying different series of letters to classes, or machine translation.
+RNNs are great for tasks that require a many-to-one, or many-to-many mapping. For example, a "character-level RNN" uses  the individual characters in a given string as its input, rather than words or sentences. The network learns the underlying patterns that govern which character is allowed next to which one in a given language. In a many-to-one architecture, the RNN generates only one output, which could be a class the string belongs to.
+
+In many-to-many architectures, the network receives an input sequence of characters and generates an output sequence of characters. For example mapping a string in a source language, to a similar one in a target language.
+
+Source: [Going Under the Hood of Character-Level RNNs: A NumPy-based Implementation Guide](https://towardsdatascience.com/numpy-character-level-rnn-af1428bb10a8)
+
 
 # RNNs for NLP
  We will transition into this Python notebook for our demonstration: [pytorch_char_rnn_classification_tutorial.ipynb](https://github.com/ua-datalab/MLWorkshops/blob/main/RNN/pytorch_char_rnn_classification_tutorial.ipynb)
