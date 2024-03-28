@@ -1,17 +1,26 @@
 # Introduction
 
-RNNs are a good architecture for working with sequential data. Data is received by the model one member of the sequence at a time. The relationship between adjacent members is essential to how RNN processes information. RNNs are better suited for sequences with many members, and varied lengths than the perceptron. Due to their ability to retain information about previous states and process large sequences, RNNs a good option for time-series analysis and  natural language processing.
+RNNs are a good architecture for working with sequential data in the form of x <sup>(1)</sup>, ...x <sup>(τ)</sup>. RNNs are better suited for sequences with many members, and varied lengths than the perceptron or feed-forward layers. This is because they are able to use the relationship between adjacent members of a sequence to make their predictions. Due to their ability to retain information about previous states and process large sequences, RNNs a good option for time-series analysis and  natural language processing.
 
-Parameter sharing:
-## Terminology
-- Parameter sharing: Instead of treating each value in the time index as a separate entity, parameter sharing allows for a specific piece of information to be shared in the same manner, irrespective of where in the sequence it occurs, as opposed to assigning separate parameters. Example- a given token "sister" carries the same information, no matter where in the sentence we see it. This allows us to process "I gave my sister a gift" and "I gave a gift to my sister" to extract the recipient of the gift without bothering with the order of the words.
+RNNs process sequential data by defining a [recurrence relation ](https://en.wikipedia.org/wiki/Recurrence_relation)over timesteps which is typically the following formula:
 
-## The Architecture
+$$ S_{k} = f(S_{k-1}\cdot W_{rec} + X_{k}\cdot W_{X}) $$
 
+Where $S_{k}$ is the state at time k, $X_{k}$ an exogenous input at time , $W_{rec}$ and $W_{X}$  are parameters similar to wrights. The RNN can be viewed as a state model with a [feedback loop ](https://en.wikipedia.org/wiki/Feedback). The state evolves over time due to the recurrence relation, and the feedback is fed back into the state with a delay of one timestep. This delayed feedback loop gives the model memory because it can "remember" information between timesteps in the states.
+
+The final output of the network at a certain timestep  is typically computed from one or more states.
+
+This structure allows us to predict the next state $S_{k+1}$ from the current state $S_{k}$ and current input $X_{k}$
+
+![](https://github.com/ua-datalab/MLWorkshops/blob/main/RNN/RNN.png)
+
+
+Source for information and image: [How to implement an RNN (1/2) - Minimal example](https://peterroelants.github.io/posts/rnn-implementation-part01/)
 
 
 # Use Cases
-manu-to-many, or many-to-one
+RNNs are great for tasks that require a many-to-many, or many-to-one mapping.
+
 # RNNs for NLP
 
 ## Embedding
