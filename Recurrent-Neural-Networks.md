@@ -19,9 +19,7 @@ Source for information and image: [How to implement an RNN (1/2) - Minimal examp
 
 
 # Use Cases
-RNNs are great for tasks that require a many-to-many, or many-to-one mapping.
+RNNs are great for tasks that require a many-to-many, or many-to-one mapping. Such as classifying different series of letters to classes, or machine translation.
 
 # RNNs for NLP
-
-## Embedding
-## Memory
+ We will transition into this Python notebook for our demonstration: [pytorch_char_rnn_classification_tutorial.ipynb](https://github.com/ua-datalab/MLWorkshops/blob/main/RNN/pytorch_char_rnn_classification_tutorial.ipynb)
