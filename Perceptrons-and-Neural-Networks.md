@@ -25,7 +25,7 @@ $$a = \vec{w}^T\vec{x} + b$$
 
 Once we have calculated $a$, we use the [Heaviside function](https://en.wikipedia.org/wiki/Heaviside_step_function) H as a threshold to calculate the class, either 0 or 1. Only positive values of $a$ cause a positive class prediction.
 
-For a moment, lets the geometric interpretation of the perceptron. Together, the weights and biases together form a hyperplane in n-dimensional space. We will look at a simple example in two dimensions. The hyperplane, or decision boundary, is just a line and can be written with the implicit equation $\vec{w}^t\vec{x} - b = 0$. It separates the positive class predictions from the negative class predictions.
+For a moment, lets consider the geometric interpretation of the perceptron. Together, the weights and biases together form a hyperplane in n-dimensional space. We will look at a simple example in two dimensions. The hyperplane, or decision boundary, is just a line and can be written with the implicit equation $\vec{w}^t\vec{x} - b = 0$. It separates the positive class predictions from the negative class predictions.
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/perceptron-hyperplane.JPG)
 
