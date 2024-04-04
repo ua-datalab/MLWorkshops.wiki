@@ -1,3 +1,5 @@
+📓 [CNN.ipynb](https://github.com/ua-datalab/MLWorkshops/blob/main/Convolutional_Neural_Networks/CNN.ipynb)
+
 # Computer Vision Tasks
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/cv_tasks_1.png)
@@ -14,7 +16,7 @@ Generally, we want to automate the derivation of useful information from images.
 - feature matching: detection of features and correspondence between multiple views
 
 
-# Architecture
+# CNN Architecture
 
 <img src="https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/image.webp" height="300">
 
@@ -28,45 +30,53 @@ Despite both images having the same structure, the location of the white value i
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/architecture_overview.webp)
 
-Some observations before we start: we have two new operations, convolution and pooling. Note that we use a common activation function, ReLU. Based on the output of the fully connected layers, we are performing a classification task between some number of classes. Note also that we seem to be reducing the dimensionality of the input down until we reach some number of features, and then feed this into a fully connected network which will generate the predicted class based on this reduced set of features.
+Convolutional neural network architectures consist of convolutional and pooling layers in addition to fully connected layers. Note that we use a common activation function, ReLU. Based on the output of the fully connected layers, we are performing a classification task between some number of classes. Note also that the network reduces the dimensionality of the input using the convolution and pooling layers to some compact representation, and then feeds this into the fully connected layers which will generate the predicted class.
 
 ## Convolution
 
-Pass kernels/filters over an image, high response where the image matches the filter, low response elsewhere. The kernels have learnable parameters, which means that we can use loss and backpropagation to learn kernels that find salient features.
+In the convolution operation, we pass kernels (also known as filters) over an image. We take the inner product between the kernel and a patch of the image. The output of convolution is high where the underlying image resembles the filter, and low where it does not. Once this response is calculated, it is fed through an activation function like ReLU, similar to fully connected neural networks.
 
+<img src="https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/kernel_stationary.png" height="250">
 <img src="https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/kernel_sweep.gif" height="250">
 <img src="https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/kernel_sweep_3d.webp" height="250">
 
-Here's an example of the learned filter bank of ImageNet (Krizhevsky et al.). Note that some of the filters are what we would expect: the network has learned to look for lines at various angles, as well as for dots. Not all of the filters are easily interpretable.
+Before neural networks there was significant effort expended to design kernels to detect small features, such as edges, corners, etc and use these for computer vision tasks. Neural networks allow us to set up a convolutional architecture that both learns the kernels that are useful for the given task as well as the mapping from the feature space to the output - i.e. the network learns the parameters of each kernel.
 
-Before neural networks there was significant effort to hand design kernels to detect small features, such as edges, corners, etc and use these for computer vision tasks. Neural networks allow us to set up a convolutional architecture that both learns the kernels that are useful for the given task as well as the mapping from the feature space to the output.
+Here's an example of the learned filter bank of ImageNet (Krizhevsky et al.). Note that some of the filters are what we would expect: the network has learned to look for lines at various angles, as well as for dots. Not all of the filters are easily interpretable.
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/ImageNet_kernels.jpeg)
 
-There is some additional complexity that we won't spend much time discussing. Just know that 
+In addition to specifying the number of filters and the shape of the filters, we also need to specify the stride and padding. The stride specifies how many pixels the kernel shifts by as it slides around the input image. Using zero-padding, the image will add artificial black pixels in a border around the input.
 
-Some additional complexity: stride, padding.
-
-Translational invariance -- no matter where a feature is located in the image, we will detect it with the kernel as the kernel slides around the input.
-parameter sharing -- the resulting network also benefits from a hugely reduced number of parameters, as the kernel requires learning fewer parameters. (add scale information from the powerpoint)
+![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/stride_padding.png)
 
 ## Pooling
 
-These feature maps still have very high dimension, so we pool the filter activations through a pooling layer.
+These feature maps still have very high dimension, so we pool the filter activations through a pooling layer. This can be thought of as summarizing the input. In max pool, we take the maximum of all activations, and in average pool we take the average of all activations. Typically max pool is used. There are no learnable parameters for this layer.
 
 <img src="https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/pool.jpeg" height="250">
 <img src="https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/pooling_types.webp" height="250">
+
+## Parameter Sharing
+In the AlexNet architecture, which represented a huge leap forward in image classification, input images are 227x227x3. The first convolutional layer output is 55x55x96 (290,400), so 96 filters must be learned. Each filter is 11x11x3, so we learn 11x11x3 weights and 1 bias for a total of 364 parameters per filter. Thus we need to learn 34,944 parameters in total for this convolutional layer.
+
+If we used a fully connected neural network instead, we would go from 227x227x3 (154,587) -> 55x55x96 (290,400), which requires 154587*290400 weights and 290400 biases. That's approximately 44 billion parameters for a single layer!
+
+Also note that by learning filters that are shared across all spatial locations in the image, we have achieved our goal of translation invariance.
 
 ## Activations
 
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/convnet_car_activations.jpeg)
 
-Intuition: low level detailed features to high level semantic description that is useful for classification.
+Intuition: the first layers of the network learn low level, simple features. As the input progresses deeper into the architecture of the network, these are combined to create more complex features and eventually a high level semantic description of the image is extracted. This high level semantic description is then used in the fully connected network for the learning task.
 
 # Case study: VGG-16 Architecture
+
+On the ImageNet visual database, can classify images into 1000 classes with 92.7% accuracy. There are better models now, which use more advanced architectures, but this is quite simple and effective.
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/vgg-16-cnn-architecture.webp)
 
 # Sources for images and additional resources
 - [Stanford's CS231n, CNNs for Visual Recognition](https://cs231n.github.io/) An excellent resource for neural networks as well as CNNs
 - [ConvNetJS CIFAR-10](https://cs.stanford.edu/people/karpathy/convnetjs/demo/cifar10.html) Train and test a model on CIFAR10 in your browser. Excellent demonstration of the activations at every step in the architecture.
 - [Comprehensive Guide to Convolutional Neural Networks - the ELI5 way](https://towardsdatascience.com/a-comprehensive-guide-to-convolutional-neural-networks-the-eli5-way-3bd2b1164a53)
+- [A guide to convolution arithmetic for deep learning](https://arxiv.org/abs/1603.07285)
