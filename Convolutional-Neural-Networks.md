@@ -5,15 +5,15 @@
 ![](https://github.com/ua-datalab/MLWorkshops/blob/main/images/CNN/cv_tasks_1.png)
 
 Generally, we want to automate the derivation of useful information from images. Some example tasks include:
-- classification: given an image, predict a class label
-- object detection: generate a bounding box around the object
-- semantic segmentation: assign every pixel in the image a class label
-- instance segmentation: differentiate between multiple instances of the same semantic class
-- pose recognition: for example, estimating the pose of a head, which can be used to determine what they are looking at
-- activity recognition: related to pose recognition, classify a pose or series of poses
-- object tracking: propose correspondence of detected objects across frames of a video
-- image restoration
-- feature matching: detection of features and correspondence between multiple views
+- Classification: given an image, predict a class label
+- Object detection: generate a bounding box around the object
+- Semantic segmentation: assign every pixel in the image a class label
+- Instance segmentation: differentiate between multiple instances of the same semantic class
+- Pose recognition: for example, estimating the pose of a head, which can be used to determine what they are looking at
+- Activity recognition: related to pose recognition, classify a pose or series of poses
+- Object tracking: propose correspondence of detected objects across frames of a video
+- Image restoration
+- Feature matching: detection of features and correspondence between multiple views
 
 
 # CNN Architecture
