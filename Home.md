@@ -141,15 +141,20 @@ Classical Machine Learning refers to three paradigms of learning processes: [Sup
 * Recognize the main [Dimensionality reduction algorithms](https://en.wikipedia.org/wiki/Dimensionality_reduction), for reducing the number of variables in a multidimensional experiment.
 
 #### Topics
-
-* [An Overview of Machine Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/An-Overview-of-Machine-Learning-Algorithms).
-* [An introduction to Machine Learning with Scikit-Learn](https://github.com/clizarraga-UAD7/Workshops/wiki/Introduction-to-Machine-Learning)
-* [Supervised Machine Learning: Classification Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Supervised-Machine-Learning:-Classification-Algorithms)
-* [Supervised Machine Learning: Regression Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Supervised-Machine-Learning:-Regression-Algorithms)
-* [Unsupervised Machine Learning: Clustering Algorithms](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Unsupervised-Machine-Learning:-Clustering-Algorithms)
-* [Unsupervised Machine Learning: Dimensionality Reduction](https://github.com/clizarraga-UAD7/MLWorkshops/wiki/Unsupervised-Machine-Learning:-Dimensionality-Reduction)
-
-* [An Overview of Deep Learning Algorithms](https://github.com/clizarraga-UAD7/Workshops/wiki/Overview-of-Deep-Learning-Algorithms)
+* [Intro to Scikit-Learn](https://github.com/ua-datalab/MLWorkshops/wiki/An-Overview-of-Deep-Learning-Algorithms)
+* [Supervised Learning: Regression](https://github.com/ua-datalab/MLWorkshops/wiki/An-Overview-of-ML-Algorithms)
+* [Supervised Learning: Classification](https://github.com/ua-datalab/MLWorkshops/wiki/An-Overview-of-ML-Algorithms)
+* [Unsupervised Learning: Dimensionality Reduction](https://github.com/ua-datalab/MLWorkshops/wiki/Unsupervised-ML:-Dimensionality-Reduction)
+* [Unsupervised Learning: Clustering](https://github.com/ua-datalab/MLWorkshops/wiki/Unsupervised-ML:-Clustering-Algorithms)
+* [Ensemble Learning: Bagging](https://github.com/ua-datalab/MLWorkshops/wiki/Ensemble-Methods:-Bagging,-Boosting,-and-Stacking.)
+* [Ensemble Learning: Boosting](https://github.com/ua-datalab/MLWorkshops/wiki/Ensemble-Methods:-Bagging,-Boosting,-and-Stacking.)
+* [Reinforcement Learning](https://github.com/ua-datalab/MLWorkshops/tree/main/ReinforcementLearning)
+* [Perceptrons](https://github.com/ua-datalab/MLWorkshops/tree/main/Perceptrons_and_Neural_Networks)
+* [Convolutional Neural Networks (CNN)](https://github.com/ua-datalab/MLWorkshops/tree/main/Convolutional_Neural_Networks)
+* [Recurrent Neural Networks (RNN)](https://github.com/ua-datalab/MLWorkshops/tree/main/RNN)
+* [Generative Adversarial Networks (GAN)]()
+* [Autoencoders](https://github.com/ua-datalab/MLWorkshops/tree/main/Autoencoders)
+* [LLMs]()
 
 ***
 
