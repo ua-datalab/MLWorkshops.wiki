@@ -1,3 +1,5 @@
+📓 [autoencoder.ipynb](https://github.com/ua-datalab/MLWorkshops/blob/main/Autoencoders/autoencoder.ipynb)
+
 # Structure
 <img src="https://github.com/ua-datalab/MLWorkshops/blob/main/images/Autoencoder/autoencoder.webp" height="300">
 
