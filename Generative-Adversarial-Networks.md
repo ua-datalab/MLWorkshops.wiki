@@ -19,7 +19,7 @@ Both the generator and the discriminator are [neural networks](https://en.wikipe
 * [DGAN Tutorial](https://pytorch.org/tutorials/beginner/dcgan_faces_tutorial.html). Train a generative adversarial network (GAN) to generate new celebrities after showing it pictures of many real celebrities. (uses PyTorch)
 * [Introduction to generative adversarial networks](https://github.com/jonbruner/generative-adversarial-networks/tree/master). Build a neural network that learns to generate handwritten digits. Jon Bruner(uses Tensorflow). 
 * [GAN tutorial](https://github.com/tomsercu/gan-tutorial-pytorch). A GAN that generates small images. Tom Sercu (uses PyTorch). 
-
+* [GAN](https://github.com/diegoalejogm/gans/tree/master). Diego Gomez.
 
 ***
 
