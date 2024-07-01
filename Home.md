@@ -1,9 +1,9 @@
 
 # Welcome to the Machine Learning Workshops Wiki!
 
-<p><img src="https://github.com/clizarraga-UAD7/MLWorkshops/blob/main/images/HorseStatue.jpeg?raw=true" width="640">
+<p><img src="https://media.licdn.com/dms/image/D4D22AQHx2oTB4lljhA/feedshare-shrink_2048_1536/0/1719550119861?e=1722470400&v=beta&t=gnh9nT0vKeUwxTjry0h_vh93rXWBrSrhUMqAJi_6ISk" width="640">
 
-(Image by Author: Rillito River Loop, Brandi Fenton Memorial Park. Tucson, AZ)
+(Image by Author: Gina Acosta Gutiérrez)
 ***
 
 ## Main Classical Machine Learning Algorithms
