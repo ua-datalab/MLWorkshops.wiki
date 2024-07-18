@@ -80,3 +80,4 @@ On the ImageNet visual database, can classify images into 1000 classes with 92.7
 - [ConvNetJS CIFAR-10](https://cs.stanford.edu/people/karpathy/convnetjs/demo/cifar10.html) Train and test a model on CIFAR10 in your browser. Excellent demonstration of the activations at every step in the architecture.
 - [Comprehensive Guide to Convolutional Neural Networks - the ELI5 way](https://towardsdatascience.com/a-comprehensive-guide-to-convolutional-neural-networks-the-eli5-way-3bd2b1164a53)
 - [A guide to convolution arithmetic for deep learning](https://arxiv.org/abs/1603.07285) A thorough overview of convolution, stride, and padding
+- [Introduction to CNN](https://github.com/nextgensh/ua-teaching/blob/main/cnn/cnn-intro.ipynb). Shravan Aras.
