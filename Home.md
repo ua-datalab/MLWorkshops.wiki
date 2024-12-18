@@ -1,9 +1,9 @@
 
 # Welcome to the Machine Learning Workshops Wiki!
 
-<p><img src="https://media.licdn.com/dms/image/D4D22AQHx2oTB4lljhA/feedshare-shrink_2048_1536/0/1719550119861?e=1722470400&v=beta&t=gnh9nT0vKeUwxTjry0h_vh93rXWBrSrhUMqAJi_6ISk" width="480">
+<p><img src="https://images.unsplash.com/photo-1644325349124-d1756b79dd42?q=80&w=2075&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" width="480">
 
-(Image by Author: Gina Acosta Gutiérrez)
+(Image by Author: [Conny Schneider](https://unsplash.com/@choys_). Unsplash.com)
 ***
 
 ## Main Classical Machine Learning Algorithms
