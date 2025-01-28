@@ -6,61 +6,63 @@
 
 ***
 
-### Please see: [A Python for Data Science Refresher](https://tinyurl.com/DataAnalysisPython)
+#### Please see: [A Python for Data Science Refresher](https://tinyurl.com/DataAnalysisPython)
 
 ***
 
-#### Learning Problems
+## Learning Problems
 
-1. [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). Supervised model algorithms learn relationships using a dataset that already contains the label that the model should predict. However, they can only recognize and learn structures that are contained in the training data.
+### 1. [**Supervised Learning**](https://en.wikipedia.org/wiki/Supervised_learning). 
+Supervised model algorithms learn relationships using a dataset that already contains the label that the model should predict. However, they can only recognize and learn structures contained in the training data.
 
-There are two main types of supervised learning problems: they are _classification_ which involves predicting a class label and _regression_ which involves predicting a numerical value.
+There are two main types of supervised learning problems: _**classification**_ which involves predicting a class label and _**regression**_ which consists in predicting a numerical value.
 
-* _Classification_: Supervised learning problem that involves predicting a class label.
-* _Regression_: Supervised learning problem that involves predicting a numerical label.
+* _**Classification**_: Supervised learning problem that involves predicting a class label.
+* _**Regression**_: Supervised learning problem that involves predicting a numerical label.
 
 Both classification and regression problems may have one or more input variables and input variables may be any data type, such as numerical or categorical.
 
+<!--
 <details>
 <summary>:paperclip: Examples:</summary>
 
 </details>
+-->
 
 
 
 
 
-
-<p><img src="https://miro.medium.com/max/1400/1*589X2eXJJkatGRG-z-s_oA.png" height=300><br>
+<p><img src="https://miro.medium.com/max/1400/1*589X2eXJJkatGRG-z-s_oA.png" width=600><br>
 
 [Image credit: Jorge Leonel - Medium](https://medium.com/@jorgesleonel/supervised-learning-c16823b00c13)
 
-<p><img src="https://miro.medium.com/max/1400/1*SS51laVNAHEXIcJDyHk3iw.png" height=300><br>
+<p><img src="https://miro.medium.com/max/1400/1*SS51laVNAHEXIcJDyHk3iw.png" width=600><br>
 
 [Image credit: Jorge Leonel - Medium](https://medium.com/@jorgesleonel/supervised-learning-c16823b00c13)
 
 <details>
 <summary>:paperclip: Examples:</summary>
 
-* Credit card fraud detection. The input data would be the features of a credit card transaction, such as the amount of the transaction, the type of card, and the location of the transaction. The output data would be whether the transaction is fraudulent or not. The model would be trained on a dataset of fraudulent and non-fraudulent transactions, and it would learn to predict whether a new transaction is fraudulent or not. 
-
-* Classification of images. Using images that are already assigned to a class, they learn to recognize relationships that they can then apply to new images.
+> * Credit card fraud detection. The input data would be the features of a credit card transaction, such as the amount of the transaction, the type of card, and the location of the transaction. The output data would be whether the transaction is fraudulent or not. The model would be trained on a dataset of fraudulent and non-fraudulent transactions, and it would learn to predict whether a new transaction is fraudulent or not. 
+> * Classification of images. Using images that are already assigned to a class, they learn to recognize relationships that they can then apply to new images.
 
 </details>
 
-2. [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning). Unsupervised model algorithms learn from a dataset, but one that does not yet have these labels. They try to recognize their own rules and structures in order to be able to classify the data into groups that have the same properties as far as possible. 
+### 2. [**Unsupervised Learning**](https://en.wikipedia.org/wiki/Unsupervised_learning). 
+Unsupervised model algorithms learn from a dataset, but one that does not yet have these labels. They try to recognize their own rules and structures to be able to classify the data that have the same properties as far as possible. 
 
-There are many types of unsupervised learning, although there are two main problems that are often encountered by a practitioner: they are clustering which involves finding groups in the data and density estimation which involves summarizing the distribution of data.
+There are many types of unsupervised learning, although there are two main problems that are often encountered by a practitioner: they are clustering which involves finding groups in the data, and density estimation which involves summarizing the distribution of data.
 
-* Clustering: Unsupervised learning problem that involves finding groups in data.
-* Density Estimation: Unsupervised learning problem that involves summarizing the distribution of data.
+* _**Clustering**_: Unsupervised learning problem that involves finding groups in data.
+* _**Density Estimation**_: Unsupervised learning problem that involves summarizing the distribution of data.
 
-Clustering and density estimation may be performed to learn about the patterns in the data.
+_**Clustering**_ and _**density estimation**_ may be performed to learn about the patterns in the data.
 
-Additional unsupervised methods may also be used, such as visualization which involves graphing or plotting data in different ways and projection methods which involves reducing the dimensionality of the data.
+Additional unsupervised methods may also be used, such as _**visualization**_ which involves graphing or plotting data in different ways, and projection methods which involves reducing the dimensionality of the data.
 
-* Visualization: Unsupervised learning problem that involves creating plots of data.
-* Projection: Unsupervised learning problem that involves creating lower-dimensional representations of data.
+* _**Visualization**_: Unsupervised learning problem that involves creating plots of data.
+* _**Projection**_: Unsupervised learning problem that involves creating lower-dimensional representations of data.
 
 <p><img src="https://miro.medium.com/max/977/1*5f8VujKLQKhQZRafA2t9hw.png" height=300><br>
 
@@ -69,13 +71,14 @@ Additional unsupervised methods may also be used, such as visualization which in
 <details>
 <summary>:paperclip: Examples:</summary>
 
-Customer segmentation is the process of grouping customers based on shared characteristics to understand their behavior and target marketing campaigns effectively.
-
-Unsupervised learning can be used for customer segmentation, image clustering, and text clustering to gain insights from data. 
+> Customer segmentation is the process of grouping customers based on shared characteristics to understand their behavior and target marketing campaigns effectively.
+>
+> Unsupervised learning can be used for customer segmentation, image clustering, and text clustering to gain insights from data. 
 
 </details>
 
-3. [Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning). The main difference is that the model does not need much data to train. It learns structures by being rewarded for desired behaviors and punished for bad ones.
+### 3. [**Reinforcement Learning**](https://en.wikipedia.org/wiki/Reinforcement_learning). 
+The main difference is that the model does not need much data to train. It learns structures by being rewarded for desired behaviors and punished for bad ones.
 
 <p><img src="https://techvidvan.com/tutorials/wp-content/uploads/sites/2/2020/08/Reinforcement-Learning-in-ML-TV.jpg" height= 300><br>
 
@@ -84,62 +87,64 @@ Unsupervised learning can be used for customer segmentation, image clustering, a
 <details>
 <summary>:paperclip: Examples:</summary>
 
-The use of an environment means that there is no fixed training dataset, but rather a goal or set of goals that an agent is required to achieve, actions they may perform, and feedback about performance toward the goal.
-
-Reinforcement learning is a powerful tool in machine learning that can be used to train agents to take actions that maximize rewards in complex environments, such as playing games, robotics, and stock trading.
-
-The agent is given a reward for taking actions that lead to a desired outcome, and over time, the agent learns to take actions that maximize the reward through trial and error.
+> The use of an environment means that there is no fixed training dataset, but rather a goal or set of goals that an agent is required to achieve, actions they may perform, and feedback about performance toward the goal.
+>
+> Reinforcement learning is a powerful tool in machine learning that can be used to train agents to take actions that maximize rewards in complex environments, such as playing games, robotics, and stock trading.
+>
+> The agent is given a reward for taking actions that lead to a desired outcome, and over time, the agent learns to take actions that maximize the reward through trial and error.
 
 </details>
 
-#### Hybrid Learning Problems
+### Hybrid Learning Problems
 
-4. [Semi-Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision#Semi-supervised_learning). It is a mixture of [supervised](https://en.wikipedia.org/wiki/Supervised_learning) learning and [unsupervised](https://en.wikipedia.org/wiki/Unsupervised_learning) learning. The model has a relatively small data set with labels available and a much larger data set with unlabeled data. The goal is to learn relationships from the small amount of labeled information and test those relationships in the unlabeled data set to learn from them.
+### 4. [Semi-Supervised Learning](https://en.wikipedia.org/wiki/Weak_supervision#Semi-supervised_learning). 
+It is a mixture of [supervised](https://en.wikipedia.org/wiki/Supervised_learning) learning and [unsupervised](https://en.wikipedia.org/wiki/Unsupervised_learning) learning. The model has a relatively small data set with labels available and a much larger data set with unlabeled data. The goal is to learn relationships from the small amount of labeled information and test those relationships in the unlabeled data set to learn from them.
 
 <details>
 <summary>:paperclip: Examples:</summary>
 
-
-Semi-supervised learning can be used to train a model to classify images by using a small dataset of labeled images and a large dataset of unlabeled images. This method helps the model to learn important features for classification and generalize to new images, making it a powerful tool for improving prediction accuracy with limited labeled data. 
-
-Semi-supervised learning can be used for text classification and speech recognition. It involves training a model on a small dataset of labeled data and a large dataset of unlabeled data to learn important features and generalize to new data. 
-
+> Semi-supervised learning can be used to train a model to classify images by using a small dataset of labeled images and a large dataset of unlabeled images. This method helps the model to learn important features for classification and generalize to new images, making it a powerful tool for improving prediction accuracy with limited labeled data. 
+>
+> Semi-supervised learning can be used for text classification and speech recognition. It involves training a model on a small dataset of labeled data and a large dataset of unlabeled data to learn important features and generalize to new data. 
 
 </details>
 
 
-5. [Self-Supervised Learning](https://en.wikipedia.org/wiki/Self-supervised_learning). It learns from the unlabeled sample [data](https://en.wikipedia.org/wiki/Data). It can be regarded as an intermediate form between [supervised](https://en.wikipedia.org/wiki/Supervised_learning) and [unsupervised learning](https://en.wikipedia.org/wiki/Unsupervised_learning). It is based on an [artificial neural network](https://en.wikipedia.org/wiki/Artificial_neural_network) or other models such as a [decision list](https://en.wikipedia.org/wiki/Decision_list). The model learns in two steps. First, the task is solved based on pseudo-labels which help to initialize the model parameters. Second, the actual task is performed with supervised or unsupervised learning. Self-supervised learning has produced promising results in recent years and has found practical application in [audio processing](https://en.wikipedia.org/wiki/Audio_signal_processing) and is being used by [Facebook](https://en.wikipedia.org/wiki/Facebook) and others for [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition).
+### 5. [Self-Supervised Learning](https://en.wikipedia.org/wiki/Self-supervised_learning). 
+It learns from the unlabeled sample [data](https://en.wikipedia.org/wiki/Data). It can be regarded as an intermediate form between [supervised](https://en.wikipedia.org/wiki/Supervised_learning) and [unsupervised learning](https://en.wikipedia.org/wiki/Unsupervised_learning). It is based on an [artificial neural network](https://en.wikipedia.org/wiki/Artificial_neural_network) or other models such as a [decision list](https://en.wikipedia.org/wiki/Decision_list). The model learns in two steps. First, the task is solved based on pseudo-labels which help to initialize the model parameters. Second, the actual task is performed with supervised or unsupervised learning. Self-supervised learning has produced promising results in recent years and has found practical application in [audio processing](https://en.wikipedia.org/wiki/Audio_signal_processing) and is being used by [Facebook](https://en.wikipedia.org/wiki/Facebook) and others for [speech recognition](https://en.wikipedia.org/wiki/Speech_recognition).
 
 <details>
 <summary>:paperclip: Examples:</summary>
 
-Self-supervised learning can be used to denoise images, such as faces, without the need for labeled data, improving prediction accuracy. The model would be trained on a dataset of noisy images of faces, and it would learn to predict the original, denoised image from the noisy image.
-
-Self-supervised learning can be used for text completion and speech enhancement. Models are trained on datasets to predict the next word in a sentence or enhance speech with high accuracy. For example, a model could be trained to complete text in news articles. The model would be trained on a dataset of news articles, and it would learn to predict the next word in a sentence from the previous words in the sentence. 
+> Self-supervised learning can be used to denoise images, such as faces, without the need for labeled data, improving prediction accuracy. The model would be trained on a dataset of noisy images of faces, and it would learn to predict the original, denoised image from the noisy image.
+>
+> Self-supervised learning can be used for text completion and speech enhancement. Models are trained on datasets to predict the next word in a sentence or enhance speech with high accuracy. For example, a model could be trained to complete text in news articles. The model would be trained on a dataset of news articles, and it would learn to predict the next word in a sentence from the previous words in the sentence. 
 
 </details>
 
 
-6. [Multi-Instance Learning](https://en.wikipedia.org/wiki/Multiple_instance_learning). It is a type of [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning). Instead of receiving a set of instances that are individually labeled, the learner receives a set of labeled bags, each containing many instances. In the simple case of multiple-instance [binary classification](https://en.wikipedia.org/wiki/Binary_classification), a bag may be labeled negative if all the instances in it are negative. On the other hand, a bag is labeled positive if there is at least one instance in it that is positive. From a collection of labeled bags, the learner tries to either (i) induce a concept that will label individual instances correctly or (ii) learn how to label bags without inducing the concept.
+### 6. [Multi-Instance Learning](https://en.wikipedia.org/wiki/Multiple_instance_learning). 
+It is a type of [supervised learning](https://en.wikipedia.org/wiki/Supervised_learning). Instead of receiving a set of instances that are individually labeled, the learner receives a set of labeled bags, each containing many instances. In the simple case of multiple-instance [binary classification](https://en.wikipedia.org/wiki/Binary_classification), a bag may be labeled negative if all the instances in it are negative. On the other hand, a bag is labeled positive if there is at least one instance in it that is positive. From a collection of labeled bags, the learner tries to either (i) induce a concept that will label individual instances correctly or (ii) learn how to label bags without inducing the concept.
 
 <details>
 <summary>:paperclip: Examples:</summary>
 
-Multiple instance learning can be used to classify images by training a model on a dataset of bags of instances. This approach can improve prediction accuracy for a variety of problems where data is in the form of bags of instances. For example, a model could be trained to classify text as spam or not spam. The model would be trained on a dataset of text, where each text is a bag of instances. The instances in a bag could be the words in the text, or they could be features extracted from the text.
-
-Multiple instance learning can be used for text classification and drug discovery. The model is trained on a dataset of bags of instances, where the instances are related to each other, and the model learns to predict the label or activity based on the instances in the bag. The instances in a bag could be the chemical structure of the drug, or they could be features extracted from the chemical structure. 
+> Multiple instance learning can be used to classify images by training a model on a dataset of bags of instances. This approach can improve prediction accuracy for a variety of problems where data is in the form of bags of instances. For example, a model could be trained to classify text as spam or not spam. The model would be trained on a dataset of text, where each text is a bag of instances. The instances in a bag could be the words in the text, or they could be features extracted from the text.
+>
+> Multiple instance learning can be used for text classification and drug discovery. The model is trained on a dataset of bags of instances, where the instances are related to each other, and the model learns to predict the label or activity based on the instances in the bag. The instances in a bag could be the chemical structure of the drug, or they could be features extracted from the chemical structure. 
 
 </details>
 
 
-#### [Statistical Inference](https://en.wikipedia.org/wiki/Statistical_inference). 
+### 7. [Statistical Inference](https://en.wikipedia.org/wiki/Statistical_inference). 
 
 Statistical inference is the process of using [data analysis](https://en.wikipedia.org/wiki/Data_analysis) to infer properties of an underlying [distribution of probability](https://en.wikipedia.org/wiki/Probability_distribution).
 <p><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Normality_Histogram.png/800px-Normality_Histogram.png" height=300><br>
 
 [Image credit: Wikipedia](https://en.wikipedia.org/wiki/Statistical_inference)
 
-8. [Concept Learning](https://en.wikipedia.org/wiki/Concept_learning). Concept learning is a strategy that requires a learner to compare and contrast groups or categories that contain concept-relevant features with groups or categories that do not contain concept-relevant features. 
+### 8. [Concept Learning](https://en.wikipedia.org/wiki/Concept_learning). 
+Concept learning is a strategy that requires a learner to compare and contrast groups or categories that contain concept-relevant features with groups or categories that do not contain concept-relevant features. 
 <p><img src="https://blogs.kcl.ac.uk/aflkings/files/2018/08/what-is-a-concept-map-768x650.gif" height=300><br> 
 
 [Image credit: King's Academy](https://blogs.kcl.ac.uk/aflkings/students-directing-their-own-learning/concept-mapping/)
@@ -147,27 +152,27 @@ Statistical inference is the process of using [data analysis](https://en.wikiped
 <details>
 <summary>:paperclip: Examples:</summary>
 
-Concept mapping can aid in feature selection for machine learning models, as demonstrated in the example of fruit classification. The concept map could be used to identify the most important concepts for fruit classification, such as color, shape, and size. The features that are related to those concepts, such as the red, green, and blue values of the pixels in the image, could be selected for the model.
+> Concept mapping can aid in feature selection for machine learning models, as demonstrated in the example of fruit classification. The concept map could be used to identify the most important concepts for fruit classification, such as color, shape, and size. The features that are related to those concepts, such as the red, green, and blue values of the pixels in the image, could be selected for the model.
+>
+> Concept mapping can aid in visualizing data for machine learning models, allowing for identification of patterns and relationships to improve model accuracy. For example, a model could be trained to predict the price of a house. The concept map could be used to create a visual representation of the data, such as a scatter plot of the price of the house and the square footage of the house. 
+>
+> Concept mapping can aid in discovering knowledge from data for machine learning models, improving accuracy by identifying patterns and relationships in the data. 
 
-Concept mapping can aid in visualizing data for machine learning models, allowing for identification of patterns and relationships to improve model accuracy. For example, a model could be trained to predict the price of a house. The concept map could be used to create a visual representation of the data, such as a scatter plot of the price of the house and the square footage of the house. 
-
-Concept mapping can aid in discovering knowledge from data for machine learning models, improving accuracy by identifying patterns and relationships in the data. 
-Sure, here are some examples of concept mapping in machine learning:
-
-* Feature selection. 
+> Examples of concept mapping in machine learning:
+> * Feature selection. 
 Concept mapping can be used to select features for machine learning models. The concept map can be used to identify the most important concepts for the task at hand, and the features that are related to those concepts can be selected for the model.
-
-For example, a model could be trained to classify images of fruits. The concept map could be used to identify the most important concepts for fruit classification, such as color, shape, and size. The features that are related to those concepts, such as the red, green, and blue values of the pixels in the image, could be selected for the model.
-
-* Data visualization. 
+>
+> For example, a model could be trained to classify images of fruits. The concept map could be used to identify the most important concepts for fruit classification, such as color, shape, and size. The features that are related to those concepts, such as the red, green, and blue values of the pixels in the image, could be selected for the model.
+>
+> * Data visualization. 
 Concept mapping can be used to visualize data for machine learning models. The concept map can be used to create a visual representation of the data, which can help to identify patterns and relationships in the data.
-
-For example, a model could be trained to predict the price of a house. The concept map could be used to create a visual representation of the data, such as a scatter plot of the price of the house and the square footage of the house. The patterns and relationships in the data can be identified from the visual representation, which can help to improve the accuracy of the model.
-
-* Knowledge discovery. 
+>
+> For example, a model could be trained to predict the price of a house. The concept map could be used to create a visual representation of the data, such as a scatter plot of the price of the house and the square footage of the house. The patterns and relationships in the data can be identified from the visual representation, which can help to improve the accuracy of the model.
+>
+> * Knowledge discovery. 
 Concept mapping can be used to discover knowledge from data for machine learning models. The concept map can be used to identify patterns and relationships in the data, which can be used to discover new knowledge about the data.
-
-For example, a model could be trained to predict the risk of a patient developing a disease. The concept map could be used to identify patterns and relationships in the data, such as the patient's age, gender, and medical history. 
+>
+> For example, a model could be trained to predict the risk of a patient developing a disease. The concept map could be used to identify patterns and relationships in the data, such as the patient's age, gender, and medical history. 
 
 </details>
 
