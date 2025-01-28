@@ -357,9 +357,9 @@ Examples of reinforcement learning algorithms:
 ### Using the Scikit-Learn to build ML models.
 
 
-<p><img src="https://scikit-learn.org/stable/_static/ml_map.png">
+<p><img src="https://github.com/ua-datalab/MLWorkshops/blob/main/images/Scikit-learn-lib.png?raw=true">
 
-[Image credit: Scikit-learn](https://scikit-learn.org/stable/tutorial/machine_learning_map/index.html)
+[Image credit: Scikit-learn](https://scikit-learn.org/stable/machine_learning_map.html)
 
 
 Scikit-learn is a machine-learning library for Python. It features various [classification](https://en.wikipedia.org/wiki/Statistical_classification), [regression analysis](https://en.wikipedia.org/wiki/Regression_analysis), [cluster analysis](https://en.wikipedia.org/wiki/Cluster_analysis), and efficient tools for [data mining](https://en.wikipedia.org/wiki/Data_mining) and [data analysis](https://en.wikipedia.org/wiki/Data_analysis). It’s built on [NumPy](https://en.wikipedia.org/wiki/NumPy), [SciPy](https://en.wikipedia.org/wiki/SciPy), and [Matplotlib](https://en.wikipedia.org/wiki/Matplotlib).
