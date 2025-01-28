@@ -258,9 +258,9 @@ Transfer learning in machine learning can improve accuracy, reduce training time
 </details>
 
 13. [Ensemble Learning](https://en.wikipedia.org/wiki/Ensemble_learning). This method uses multiple learning algorithms to obtain better [predictive performance](https://en.wikipedia.org/wiki/Predictive_inference) than could be obtained from any of the constituent learning algorithms alone.
-<p><img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Ensemble_Aggregation.png" width=800><br> 
+<p><img src="https://spotintelligence.com/wp-content/uploads/2024/03/bagging-boosting-stacking.jpg" width=800><br> 
 
-[Image credit: Wikipedia](https://en.wikipedia.org/wiki/Ensemble_learning)
+[Image credit: Spot Intelligence](https://spotintelligence.com/2023/08/09/ensemble-learning/)
 
 <details>
 <summary> :paperclip: Examples:</summary>
