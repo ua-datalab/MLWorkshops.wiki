@@ -1,4 +1,4 @@
-## What is Machine Learning?
+# What is Machine Learning?
 
 <p><img src="https://github.com/clizarraga-UAD7/Workshops/blob/main/JPM_MLAI.png" height=400><br> 
 
@@ -28,10 +28,6 @@ Both classification and regression problems may have one or more input variables
 
 </details>
 -->
-
-
-
-
 
 <p><img src="https://miro.medium.com/max/1400/1*589X2eXJJkatGRG-z-s_oA.png" width=600><br>
 
@@ -176,7 +172,8 @@ Concept mapping can be used to discover knowledge from data for machine learning
 
 </details>
 
-9. [Deductive Reasoning](https://en.wikipedia.org/wiki/Deductive_reasoning). It is the mental process of drawing deductive [inferences](https://en.wikipedia.org/wiki/Inference). An inference is deductively [valid](https://en.wikipedia.org/wiki/Validity_(logic)) if its conclusion follows logically from its [premises](https://en.wikipedia.org/wiki/Premise), i.e. if it is impossible for the premises to be true and the conclusion to be false.
+### 9. [Deductive Reasoning](https://en.wikipedia.org/wiki/Deductive_reasoning). 
+It is the mental process of drawing deductive [inferences](https://en.wikipedia.org/wiki/Inference). An inference is deductively [valid](https://en.wikipedia.org/wiki/Validity_(logic)) if its conclusion follows logically from its [premises](https://en.wikipedia.org/wiki/Premise), i.e. if it is impossible for the premises to be true and the conclusion to be false.
 <p><img src="https://oercommons.s3.amazonaws.com/media/courseware/openstax/m49013/CNX_Psych_02_01_Reasoning.jpg" height=300><br> 
 
 [Image credit: OER Commons](https://www.oercommons.org/courseware/module/15299/student/?task=3)
@@ -184,14 +181,15 @@ Concept mapping can be used to discover knowledge from data for machine learning
 <details>
 <summary>:paperclip: Examples:</summary>
 
-Deductive reasoning is used in machine learning for spam filtering and fraud detection based on a set of rules. These rules can be based on the content of the email, the sender's address, or other factors. For example, a rule might state that any email that contains the word "free" is likely to be spam.
-
-Deductive reasoning can improve the accuracy of machine learning models in medical diagnosis by classifying patients based on a set of rules. For example, a rule might state that any patient who has a fever, cough, and shortness of breath is likely to have pneumonia. 
+> Deductive reasoning is used in machine learning for spam filtering and fraud detection based on a set of rules. These rules can be based on the content of the email, the sender's address, or other factors. For example, a rule might state that any email that contains the word "free" is likely to be spam.
+>
+> Deductive reasoning can improve the accuracy of machine learning models in medical diagnosis by classifying patients based on a set of rules. For example, a rule might state that any patient who has a fever, cough, and shortness of breath is likely to have pneumonia. 
 
 </details>
 
 
-10. [Transductive Learning](https://en.wikipedia.org/wiki/Transduction_(machine_learning)). In logic, statistical inference, and supervised learning, transduction or transductive inference is reasoning from observed, specific (training) cases to specific (test) cases. In contrast, induction is reasoning from observed training cases to general rules, which are then applied to the test cases.
+### 10. [Transductive Learning](https://en.wikipedia.org/wiki/Transduction_(machine_learning)). 
+In logic, statistical inference, and supervised learning, transduction or transductive inference is reasoning from observed, specific (training) cases to specific (test) cases. In contrast, induction is reasoning from observed training cases to general rules, which are then applied to the test cases.
 <p><img src="https://machinelearningmastery.com/wp-content/uploads/2017/08/Relationship-between-Induction-Deduction-and-Transduction.png" height=300><br> 
 
 [Image credit: Jason Brownlee - Machine Learning Mastery](https://machinelearningmastery.com/transduction-in-machine-learning/)
@@ -199,16 +197,17 @@ Deductive reasoning can improve the accuracy of machine learning models in medic
 <details>
 <summary>:paperclip: Examples:</summary>
 
-Transductive learning trains a model to classify images using both labeled and unlabeled datasets.
-It is a powerful tool that improves prediction accuracy with limited labeled data.
-
-For example, a model could be trained to classify images of cats and dogs. The model would be trained on a dataset of labeled images, such as images of cats with the label "cat" and images of dogs with the label "dog." The model would also be trained on a dataset of unlabeled images, such as images of animals that are not cats or dogs. Over time, the model would learn to classify images of cats and dogs with high accuracy.
+> Transductive learning trains a model to classify images using both labeled and unlabeled datasets.
+> It is a powerful tool that improves prediction accuracy with limited labeled data.
+>
+> For example, a model could be trained to classify images of cats and dogs. The model would be trained on a dataset of labeled images, such as images of cats with the label "cat" and images of dogs with the label "dog." The model would also be trained on a dataset of unlabeled images, such as images of animals that are not cats or dogs. Over time, the model would learn to classify images of cats and dogs with high accuracy.
 
 </details>
 
-#### Learning Techniques
+## Learning Techniques
 
-10. [Multi-Task Learning](https://en.wikipedia.org/wiki/Multi-task_learning).  Multiple learning tasks are solved at the same time while exploiting commonalities and differences across tasks.
+### 10. [Multi-Task Learning](https://en.wikipedia.org/wiki/Multi-task_learning).  
+Multiple learning tasks are solved at the same time while exploiting commonalities and differences across tasks.
 <p><img src="https://miro.medium.com/max/1130/1*iMoxNEoJQgYTj1eyZWYypw.webp" height=300><br> 
 
 [Image credit: Sebastian Ruder](https://ruder.io/multi-task/)
@@ -216,16 +215,17 @@ For example, a model could be trained to classify images of cats and dogs. The m
 <details>
 <summary>:paperclip: Examples:</summary>
 
-Multi-task learning in machine learning can be used for image classification and object detection, where a model is trained to predict the label of an image and the location of objects within it.
+> Multi-task learning in machine learning can be used for image classification and object detection, where a model is trained to predict the label of an image and the location of objects within it.
 
-Multi-task learning can train a model to classify text and analyze sentiment, improving accuracy over time.
+> Multi-task learning can train a model to classify text and analyze sentiment, improving accuracy over time.
 
-Multi-task learning can train a model to recognize speech and model language by predicting the transcript of speech and the next word in text, leading to high accuracy in speech recognition and language modeling.
+> Multi-task learning can train a model to recognize speech and model language by predicting the transcript of speech and the next word in text, leading to high accuracy in speech recognition and language modeling.
 
 
 </details>
 
-11. [Active Learning](https://en.wikipedia.org/wiki/Active_learning_(machine_learning)). It is the case when a learning algorithm can interactively query a user (or some other information source) to label new data points with the desired outputs.
+### 11. [Active Learning](https://en.wikipedia.org/wiki/Active_learning_(machine_learning)). 
+It is the case when a learning algorithm can interactively query a user (or some other information source) to label new data points with the desired outputs.
 <p><img src="https://miro.medium.com/proxy/0*POknmzUrVHynYIZY.png" height=300><br> 
 
 [Image credit: Chris Zhu - Towards Data Science](https://chriszhu12.medium.com/light-bulb-machine-learning-made-easy-43e64f5124bd)
@@ -233,20 +233,21 @@ Multi-task learning can train a model to recognize speech and model language by 
 <details>
 <summary> :paperclip: Examples:</summary>
 
-Active learning can be used to train machine learning models for image classification by querying humans for labels of unlabeled images, resulting in improved accuracy.
-
-Active learning can train a model to classify text by querying a human for labels of unlabeled text and retraining the model on the updated dataset until the desired accuracy is achieved.
-For instance, a model can be trained to classify emails as spam or not spam by learning from labeled and queried text.
-
-Active learning can be used to train a model for medical diagnosis by querying a human for diagnoses of unlabeled data and retraining the model until desired accuracy is achieved.
-
-Active learning in machine learning can improve accuracy, reduce labeling cost, increase efficiency, and improve interpretability. However, it can also be expensive, challenging with limited labeled data, and difficult to use with complex models or to improve interpretability.
+> Active learning can be used to train machine learning models for image classification by querying humans for labels of unlabeled images, resulting in improved accuracy.
+>
+> Active learning can train a model to classify text by querying a human for labels of unlabeled text and retraining the model on the updated dataset until the desired accuracy is achieved.
+> For instance, a model can be trained to classify emails as spam or not spam by learning from labeled and queried text.
+>
+> Active learning can be used to train a model for medical diagnosis by querying a human for diagnoses of unlabeled data and retraining the model until desired accuracy is achieved.
+>
+>Active learning in machine learning can improve accuracy, reduce labeling cost, increase efficiency, and improve interpretability. However, it can also be expensive, challenging with limited labeled data, and difficult to use with complex models or to improve interpretability.
 
 </details>
 
 
 
-12. [Transfer Learning](https://en.wikipedia.org/wiki/Transfer_learning). This type of learning focuses on storing knowledge gained while solving one problem and applying it to a different but related problem. 
+### 12. [Transfer Learning](https://en.wikipedia.org/wiki/Transfer_learning). 
+This type of learning focuses on storing knowledge gained while solving one problem and applying it to a different but related problem. 
 <p><img src="https://miro.medium.com/proxy/1*1CxVzTNILTHgDs5yJO4W9A.png" height=300><br> 
 
 [Image credit: Purnasai Gudikandula - Medium](https://purnasaigudikandula.medium.com/deep-view-on-transfer-learning-with-iamge-classification-pytorch-5cf963939575)
@@ -254,15 +255,16 @@ Active learning in machine learning can improve accuracy, reduce labeling cost, 
 <details>
 <summary> :paperclip: Examples:</summary>
 
-Transfer learning can be used in machine learning for image classification, text classification or speech recognition, by training a pre-trained model on a large dataset of images and fine-tuning it on a smaller dataset specific to the task at hand.
-
-Transfer learning can be used to train a model for  by fine-tuning a pre-trained model on a smaller dataset specific to the task at hand.
-
-Transfer learning in machine learning can improve accuracy, reduce training time, and increase model flexibility, but it also poses challenges such as data compatibility, model complexity, and interpretability. 
+> Transfer learning can be used in machine learning for image classification, text classification or speech recognition, by training a pre-trained model on a large dataset of images and fine-tuning it on a smaller dataset specific to the task at hand.
+>
+> Transfer learning can be used to train a model for  by fine-tuning a pre-trained model on a smaller dataset specific to the task at hand.
+>
+> Transfer learning in machine learning can improve accuracy, reduce training time, and increase model flexibility, but it also poses challenges such as data compatibility, model complexity, and interpretability. 
 
 </details>
 
-13. [Ensemble Learning](https://en.wikipedia.org/wiki/Ensemble_learning). This method uses multiple learning algorithms to obtain better [predictive performance](https://en.wikipedia.org/wiki/Predictive_inference) than could be obtained from any of the constituent learning algorithms alone.
+### 13. [Ensemble Learning](https://en.wikipedia.org/wiki/Ensemble_learning). 
+This method uses multiple learning algorithms to obtain better [predictive performance](https://en.wikipedia.org/wiki/Predictive_inference) than could be obtained from any of the constituent learning algorithms alone.
 <p><img src="https://spotintelligence.com/wp-content/uploads/2024/03/bagging-boosting-stacking.jpg" width=800><br> 
 
 [Image credit: Spot Intelligence](https://spotintelligence.com/2023/08/09/ensemble-learning/)
@@ -270,13 +272,13 @@ Transfer learning in machine learning can improve accuracy, reduce training time
 <details>
 <summary> :paperclip: Examples:</summary>
 
-Ensemble learning in machine learning includes methods like bagging, which creates multiple models from bootstrapped samples of training data and combines their predictions to create a final prediction.
-
-Boosting is an ensemble learning method that creates multiple models in sequence by training on residuals of the previous model, and the predictions of the individual models are combined to create a final prediction.
-
-Voting is an ensemble learning method that combines the predictions of multiple models to create a final prediction, with weights based on accuracy. 
-
-Ensemble learning can improve accuracy, reduce overfitting, and increase robustness of machine learning models, but challenges include model selection and computational complexity.
+> Ensemble learning in machine learning includes methods like bagging, which creates multiple models from bootstrapped samples of training data and combines their predictions to create a final prediction.
+> 
+> Boosting is an ensemble learning method that creates multiple models in sequence by training on residuals of the previous model, and the predictions of the individual models are combined to create a final prediction.
+> 
+> Voting is an ensemble learning method that combines the predictions of multiple models to create a final prediction, with weights based on accuracy. 
+>
+> Ensemble learning can improve accuracy, reduce overfitting, and increase robustness of machine learning models, but challenges include model selection and computational complexity.
 
 </details>
 
@@ -288,15 +290,15 @@ Ensemble learning can improve accuracy, reduce overfitting, and increase robustn
 
 Classical Machine Learning Methods can be classified into 3 major paradigms:
 
-* [Supervised Learning](https://en.wikipedia.org/wiki/Supervised_learning). 
-* [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning)
-* [Reinforcement Learning](https://en.wikipedia.org/wiki/Reinforcement_learning)
+* [**Supervised Learning**](https://en.wikipedia.org/wiki/Supervised_learning). 
+* [**Unsupervised Learning**](https://en.wikipedia.org/wiki/Unsupervised_learning)
+* [**Reinforcement Learning**](https://en.wikipedia.org/wiki/Reinforcement_learning)
 
 ## Supervised Learning
 
-In [supervised learning](https://scikit-learn.org/stable/supervised_learning.html#supervised-learning), the algorithms construct a function from input-output examples, and then it will predict the outcome given an unlabeled input.
+In [**supervised learning**](https://scikit-learn.org/stable/supervised_learning.html#supervised-learning), the algorithms construct a function from input-output examples, and then it will predict the outcome given an unlabeled input.
 
-Example problems are [classification](https://en.wikipedia.org/wiki/Statistical_classification) and [regression analysis](https://en.wikipedia.org/wiki/Regression_analysis).
+Example problems are [**classification**](https://en.wikipedia.org/wiki/Statistical_classification) and [**regression analysis**](https://en.wikipedia.org/wiki/Regression_analysis).
 
 The most widely used learning algorithms are:
 
@@ -313,7 +315,7 @@ The most widely used learning algorithms are:
 
 ## Unsupervised Learning
 
-In [Unsupervised Learning](https://en.wikipedia.org/wiki/Unsupervised_learning), the algorithms learn to detect regularity or patterns from untagged data.
+In [**Unsupervised Learning**](https://en.wikipedia.org/wiki/Unsupervised_learning), the algorithms learn to detect regularity or patterns from untagged data.
 
 Some of the most common algorithms used in unsupervised learning include: 
 1. Clustering, 
