@@ -355,11 +355,7 @@ Examples of reinforcement learning algorithms:
 
 ***
 
-### General references
-
-* [Awesome Machine Learning Visualizations](https://medium.com/analytics-vidhya/awesome-machine-learning-visualizations-5208f1617ec5) ([Github](https://github.com/mdnoorit/letslearnai/blob/master/awesome_machine_learning_visualizations.md)). Mohamed Kedir Noordeen.
-
-***
+## Scikit-Learn Python Library
 
 ### Using the Scikit-Learn to build ML models.
 
@@ -695,8 +691,10 @@ print(rsearch.best_score_)
 
 ***
 
-## References
+## General References
 
+* [A guide to the types of machine learning algorithms and their applications](https://www.sas.com/en_ie/insights/articles/analytics/machine-learning-algorithms.html). Katrina Wakefield.
+* [Awesome Machine Learning Visualizations](https://medium.com/analytics-vidhya/awesome-machine-learning-visualizations-5208f1617ec5) ([Github](https://github.com/mdnoorit/letslearnai/blob/master/awesome_machine_learning_visualizations.md)). Mohamed Kedir Noordeen.
 - [Machine Learning](https://en.wikipedia.org/wiki/Machine_learning). Wikipedia.
 - [Machine Learning Tutorial](https://techvidvan.com/tutorials/machine-learning-tutorial/). TechVidvan.
 - [ML Papers Explained](https://github.com/dair-ai/ML-Papers-Explained). DAIR.AI (Democratizing Artificial Intelligence Research, Education, and Technologies).
@@ -707,7 +705,7 @@ print(rsearch.best_score_)
 ***
 
 Created: 11/14/2022<br>
-Last update: 01/19/2024
+Last update: 01/28/2025
 
 Carlos Lizárraga
 
