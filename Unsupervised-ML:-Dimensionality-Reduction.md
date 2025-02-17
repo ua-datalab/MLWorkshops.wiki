@@ -21,7 +21,7 @@ The most popular library for [dimensionality reduction](https://en.wikipedia.org
 3. Discriminant Analysis
     - [Linear Discriminant Analysis](https://en.wikipedia.org/wiki/Linear_discriminant_analysis)
 
-
+***
 
 Some of the most popular [dimensionality reduction algorithms](https://scikit-learn.org/stable/modules/decomposition.html#decompositions) included in [scikit-learn](https://scikit-learn.org/stable/index.html) are:
 
@@ -66,6 +66,7 @@ print('The explained variance ratio is:', pca.explained_variance_ratio_)
 ## References
 
 * [Scikit-Learn Dimensionality Reduction Documentation](https://scikit-learn.org/stable/modules/decomposition.html#decompositions)
+* [`sklearn.decomposition`]( https://scikit-learn.org/stable/api/sklearn.decomposition.html)
 * [What is Dimensionality Reduction](https://www.ibm.com/think/topics/dimensionality-reduction). J. Murel, E. Kavlakoglu. IBM. 
 * [Dimensionality Reduction for Machine Learning](https://neptune.ai/blog/dimensionality-reduction). N. Barla. Neptune.ai.
 * [Introduction to Machine Learning with Scikit-Learn](https://carpentries-incubator.github.io/machine-learning-novice-sklearn/index.html). Carpentries lesson. 
