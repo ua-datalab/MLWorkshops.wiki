@@ -65,8 +65,9 @@ print('The explained variance ratio is:', pca.explained_variance_ratio_)
 
 ## References
 
-* [What is Dimensionality Reduction](https://www.ibm.com/think/topics/dimensionality-reduction). J. Murel, E. Kavlakoglu. IBM. 
 * [Scikit-Learn Dimensionality Reduction Documentation](https://scikit-learn.org/stable/modules/decomposition.html#decompositions)
+* [What is Dimensionality Reduction](https://www.ibm.com/think/topics/dimensionality-reduction). J. Murel, E. Kavlakoglu. IBM. 
+* [Dimensionality Reduction for Machine Learning](https://neptune.ai/blog/dimensionality-reduction). N. Barla. Neptune.ai.
 * [Introduction to Machine Learning with Scikit-Learn](https://carpentries-incubator.github.io/machine-learning-novice-sklearn/index.html). Carpentries lesson. 
 * [6 Dimensionality Reduction Algorithms With Python](https://machinelearningmastery.com/dimensionality-reduction-algorithms-with-python/). Jason Brownlee. Machine Learning Mastery.
 
