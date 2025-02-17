@@ -14,8 +14,8 @@
 Some of the most popular [dimensionality reduction algorithms](https://scikit-learn.org/stable/modules/decomposition.html#decompositions) included in [scikit-learn](https://scikit-learn.org/stable/index.html) are:
 
 * [Principal component analysis (PCA)](https://scikit-learn.org/stable/modules/decomposition.html#principal-component-analysis-pca) is a linear dimensionality reduction algorithm that projects data points onto a lower-dimensional subspace that preserves as much of the variance of the data as possible.
+* [Incremental Principal Component Analysis](https://scikit-learn.org/stable/auto_examples/decomposition/plot_incremental_pca.html#sphx-glr-auto-examples-decomposition-plot-incremental-pca-py) is used instead of PCA for large datasets, using less memory by processing data in smaller batches while still depending on the features of the data.
 * [Linear and Quadratic discriminant analysis (LDA)](https://scikit-learn.org/stable/modules/lda_qda.html) is a supervised dimensionality reduction algorithm that projects data points onto a lower-dimensional subspace that separates different classes of data as well as possible.
-
 * [Kernel PCA (KPCA)](https://scikit-learn.org/stable/modules/decomposition.html#kernel-principal-component-analysis-kpca) is a nonlinear dimensionality reduction algorithm that projects data points onto a lower-dimensional subspace using a kernel function.
 Sparse principal component analysis (SPCA) is a dimensionality reduction algorithm that preserves the sparsity of the data while reducing its dimensionality.
 * [Nonnegative matrix factorization (NMF)](https://scikit-learn.org/stable/modules/decomposition.html#non-negative-matrix-factorization-nmf-or-nnmf) is a dimensionality reduction algorithm that decomposes a data matrix into a nonnegative basis matrix and a coefficient matrix.
@@ -52,6 +52,7 @@ print('The explained variance ratio is:', pca.explained_variance_ratio_)
 
 ## References
 
+* [What is Dimensionality Reduction](https://www.ibm.com/think/topics/dimensionality-reduction). J. Murel, E. Kavlakoglu. IBM. 
 * [Scikit-Learn Dimensionality Reduction Documentation](https://scikit-learn.org/stable/modules/decomposition.html#decompositions)
 * [Introduction to Machine Learning with Scikit-Learn](https://carpentries-incubator.github.io/machine-learning-novice-sklearn/index.html). Carpentries lesson. 
 * [6 Dimensionality Reduction Algorithms With Python](https://machinelearningmastery.com/dimensionality-reduction-algorithms-with-python/). Jason Brownlee. Machine Learning Mastery.
@@ -62,7 +63,7 @@ print('The explained variance ratio is:', pca.explained_variance_ratio_)
 
 ***
 Created: 04/23/2023 (C. Lizárraga); 
-Last update: 01/19/2024 (C. Lizárraga)
+Last update: 02/16/2025 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
