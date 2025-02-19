@@ -12,6 +12,8 @@
 
 ## Learning Problems
 
+<img src="https://github.com/ua-datalab/MLWorkshops/raw/main/images/ML_RL.png" width=500 />
+
 ### 1. [**Supervised Learning**](https://en.wikipedia.org/wiki/Supervised_learning). 
 Supervised model algorithms learn relationships using a dataset that already contains the label that the model should predict. However, they can only recognize and learn structures contained in the training data.
 
@@ -28,13 +30,13 @@ There are two main types of supervised learning problems: _**classification**_ w
 
 * _**Classification**_: Supervised learning problem that involves predicting a class label.
 
-<img src="https://machinelearningmastery.com/wp-content/uploads/2020/01/Scatter-Plot-of-Multi-Class-Classification-Dataset.png" width=600 />
+<img src="https://machinelearningmastery.com/wp-content/uploads/2020/01/Scatter-Plot-of-Multi-Class-Classification-Dataset.png" width=500 />
 
 (Image credit: [Machine Learning Mastery](https://machinelearningmastery.com/types-of-classification-in-machine-learning/))
 
 * _**Regression**_: Supervised learning problem that involves predicting a numerical label.
 
-<img src="https://builtin.com/sites/www.builtin.com/files/styles/ckeditor_optimize/public/inline-images/polynomial-regression-3.png" width=600 />
+<img src="https://builtin.com/sites/www.builtin.com/files/styles/ckeditor_optimize/public/inline-images/polynomial-regression-3.png" width=500 />
 
 (Image credit: [Rory Spanton](https://builtin.com/machine-learning/polynomial-regression). Builtin.com)
 
@@ -68,13 +70,13 @@ There are many types of unsupervised learning, although there are two main probl
 
 * _**Clustering**_: Unsupervised learning problem that involves finding groups in data.
 
-<img src="https://developers.google.com/static/machine-learning/clustering/images/clustering_example.png" width=600 />
+<img src="https://developers.google.com/static/machine-learning/clustering/images/clustering_example.png" width=500 />
 
 (Image credit: [Google Developers](https://developers.google.com/machine-learning/clustering/overview))
 
 * _**Density Estimation**_: Unsupervised learning problem that involves summarizing the distribution of data.
 
-<img src="https://scikit-learn.org/stable/_images/sphx_glr_plot_kde_1d_003.png" width=600 />
+<img src="https://scikit-learn.org/stable/_images/sphx_glr_plot_kde_1d_003.png" width=500 />
 
 (Image credit: [Scikit-learn](https://scikit-learn.org/stable/modules/density.html))
 
@@ -85,7 +87,7 @@ Additional unsupervised methods may also be used, such as _**visualization**_ wh
 * _**Visualization**_: Unsupervised learning problem that involves creating plots of data.
 * _**Projection**_: Unsupervised learning problem that involves creating lower-dimensional representations of data.
 
-<img src="https://miro.medium.com/v2/resize:fit:4800/format:webp/1*RYrbI_N1aF7-3U3QgmxGVw.png" width=600 />
+<img src="https://miro.medium.com/v2/resize:fit:4800/format:webp/1*RYrbI_N1aF7-3U3QgmxGVw.png" width=800 />
 
 
 <details>
@@ -104,6 +106,9 @@ The main difference is that the model does not need much data to train. It learn
 
 [Image credit: TechVidvan](https://techvidvan.com/tutorials/reinforcement-learning/) 
 
+Reinforcement learning example: [Lunar Lander Video](https://youtu.be/nQxmDH3mdCY?si=Glhjl9Ux9dEO5muz)
+
+
 <details>
 <summary>:paperclip: Examples:</summary>
 
@@ -114,6 +119,10 @@ The main difference is that the model does not need much data to train. It learn
 > The agent is given a reward for taking actions that lead to a desired outcome, and over time, the agent learns to take actions that maximize the reward through trial and error.
 
 </details>
+
+***
+
+## But there are more types of machine learning
 
 ### Hybrid Learning Problems
 
