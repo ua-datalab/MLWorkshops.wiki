@@ -15,10 +15,28 @@
 ### 1. [**Supervised Learning**](https://en.wikipedia.org/wiki/Supervised_learning). 
 Supervised model algorithms learn relationships using a dataset that already contains the label that the model should predict. However, they can only recognize and learn structures contained in the training data.
 
+<p><img src="https://miro.medium.com/max/1400/1*589X2eXJJkatGRG-z-s_oA.png" width=600><br>
+
+[Image credit: Jorge Leonel - Medium](https://medium.com/@jorgesleonel/supervised-learning-c16823b00c13)
+
+<p><img src="https://miro.medium.com/max/1400/1*SS51laVNAHEXIcJDyHk3iw.png" width=600><br>
+
+[Image credit: Jorge Leonel - Medium](https://medium.com/@jorgesleonel/supervised-learning-c16823b00c13)
+
+
 There are two main types of supervised learning problems: _**classification**_ which involves predicting a class label and _**regression**_ which consists in predicting a numerical value.
 
 * _**Classification**_: Supervised learning problem that involves predicting a class label.
+
+<img src="https://machinelearningmastery.com/wp-content/uploads/2020/01/Scatter-Plot-of-Multi-Class-Classification-Dataset.png" width=600 />
+
+(Image credit: [Machine Learning Mastery](https://machinelearningmastery.com/types-of-classification-in-machine-learning/))
+
 * _**Regression**_: Supervised learning problem that involves predicting a numerical label.
+
+<img src="https://builtin.com/sites/www.builtin.com/files/styles/ckeditor_optimize/public/inline-images/polynomial-regression-3.png" width=600 />
+
+(Image credit: [Rory Spanton](https://builtin.com/machine-learning/polynomial-regression). Builtin.com)
 
 Both classification and regression problems may have one or more input variables and input variables may be any data type, such as numerical or categorical.
 
@@ -29,13 +47,6 @@ Both classification and regression problems may have one or more input variables
 </details>
 -->
 
-<p><img src="https://miro.medium.com/max/1400/1*589X2eXJJkatGRG-z-s_oA.png" width=600><br>
-
-[Image credit: Jorge Leonel - Medium](https://medium.com/@jorgesleonel/supervised-learning-c16823b00c13)
-
-<p><img src="https://miro.medium.com/max/1400/1*SS51laVNAHEXIcJDyHk3iw.png" width=600><br>
-
-[Image credit: Jorge Leonel - Medium](https://medium.com/@jorgesleonel/supervised-learning-c16823b00c13)
 
 <details>
 <summary>:paperclip: Examples:</summary>
@@ -48,10 +59,24 @@ Both classification and regression problems may have one or more input variables
 ### 2. [**Unsupervised Learning**](https://en.wikipedia.org/wiki/Unsupervised_learning). 
 Unsupervised model algorithms learn from a dataset, but one that does not yet have these labels. They try to recognize their own rules and structures to be able to classify the data that have the same properties as far as possible. 
 
+<p><img src="https://miro.medium.com/max/977/1*5f8VujKLQKhQZRafA2t9hw.png" height=300><br>
+
+[Image credit: Prerna Aditi - Medium](https://aditi22prerna.medium.com/unsupervised-learning-a24caf362e79)
+
+
 There are many types of unsupervised learning, although there are two main problems that are often encountered by a practitioner: they are clustering which involves finding groups in the data, and density estimation which involves summarizing the distribution of data.
 
 * _**Clustering**_: Unsupervised learning problem that involves finding groups in data.
+
+<img src="https://developers.google.com/static/machine-learning/clustering/images/clustering_example.png" width=600 />
+
+(Image credit: [Google Developers](https://developers.google.com/machine-learning/clustering/overview))
+
 * _**Density Estimation**_: Unsupervised learning problem that involves summarizing the distribution of data.
+
+<img src="https://scikit-learn.org/stable/_images/sphx_glr_plot_kde_1d_003.png" width=600 />
+
+(Image credit: [Scikit-learn](https://scikit-learn.org/stable/modules/density.html))
 
 _**Clustering**_ and _**density estimation**_ may be performed to learn about the patterns in the data.
 
@@ -60,9 +85,8 @@ Additional unsupervised methods may also be used, such as _**visualization**_ wh
 * _**Visualization**_: Unsupervised learning problem that involves creating plots of data.
 * _**Projection**_: Unsupervised learning problem that involves creating lower-dimensional representations of data.
 
-<p><img src="https://miro.medium.com/max/977/1*5f8VujKLQKhQZRafA2t9hw.png" height=300><br>
+<img src="https://miro.medium.com/v2/resize:fit:4800/format:webp/1*RYrbI_N1aF7-3U3QgmxGVw.png" width=600 />
 
-[Image credit: Prerna Aditi - Medium](https://aditi22prerna.medium.com/unsupervised-learning-a24caf362e79)
 
 <details>
 <summary>:paperclip: Examples:</summary>
