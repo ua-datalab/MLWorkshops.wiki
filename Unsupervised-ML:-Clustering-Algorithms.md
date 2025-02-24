@@ -46,6 +46,17 @@ These are just a few of the clustering algorithms available in scikit-learn. The
 
 ***
 
+### Data Preparation (preprocessing) 
+
+Data preparation for clustering requires scaling features to a common range.
+- For Gaussian distributions, use [Z-score normalization](https://en.wikipedia.org/wiki/Standard_score). For power-law distributions, apply [log transformations](https://en.wikipedia.org/wiki/Data_transformation_(statistics)).
+- When data doesn't follow standard distributions, use [quantiles](https://en.wikipedia.org/wiki/Quantile) to measure similarity between data points.
+- To [handle missing data](https://en.wikipedia.org/wiki/Imputation_(statistics)), either remove the affected examples or features, or use a machine learning model to predict missing values.
+
+Scikit-learn provides a range of [preprocessing tools](https://scikit-learn.org/stable/modules/preprocessing.html). The `sklearn.preprocessing` package helps change raw data into a better format for learning algorithms, which often work better when the data is standardized, and special methods are used when there are outliers in the data.
+
+***
+
 Using Scikit-learn clustering algorithms:
 
 1. [K-means](https://scikit-learn.org/stable/modules/clustering.html#k-means) <br>
@@ -86,11 +97,12 @@ The choice of metric depends on the specific application, and it is often helpfu
 * [Scikit-Learn Clustering Documentation](https://scikit-learn.org/stable/modules/clustering.html#)
 * [Introduction to Machine Learning with Scikit-Learn](https://carpentries-incubator.github.io/machine-learning-novice-sklearn/index.html). Carpentries lesson. 
 * [10 Clustering Algorithms With Python](https://machinelearningmastery.com/clustering-algorithms-with-python/). Jason Brownlee. Machine Learning Mastery.
+* [Clustering](https://developers.google.com/machine-learning/clustering). Developers Google.
 
 ***
 
 Created: 04/01/2023 (C. Lizárraga); 
-Last update: 01/19/2023 (C. Lizárraga)
+Last update: 02/24/2025 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
