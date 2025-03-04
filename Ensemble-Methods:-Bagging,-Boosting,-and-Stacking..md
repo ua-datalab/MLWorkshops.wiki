@@ -13,6 +13,8 @@ However, they achieve this goal through different approaches:
 
 :one: **[Bagging (Bootstrap Aggregating)](https://en.wikipedia.org/wiki/Bootstrap_aggregating):**
 
+<img src="https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/creative-assets/s-migr/ul/g/4b/c9/ensemble-learning-bagging.png" width=600">
+
 * **Goal:** Reduce the [variance](https://en.wikipedia.org/wiki/Variance) of the model.
 * **Method:**
     * Creates multiple subsets of the training data with replacement ([bootstrap sampling](https://en.wikipedia.org/wiki/Bootstrapping_(statistics))).
@@ -52,6 +54,8 @@ Similarly, there is a [BaggingRegressor](https://scikit-learn.org/stable/modules
 
 :two: **[Boosting](https://en.wikipedia.org/wiki/Boosting_(machine_learning)):**
 
+<img src="https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/creative-assets/s-migr/ul/g/fc/4f/ensemble-learning-boosting.png" width=600>
+
 * **Goal:** Reduce bias of the model.
 * **Method:**
     * Trains models sequentially.
@@ -88,6 +92,8 @@ There is the corresponding [AdaBoostRegressor](https://scikit-learn.org/stable/m
 ***
 
 :three: **[Stacking](https://en.wikipedia.org/wiki/Ensemble_learning#Stacking):**
+
+<img src="https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/creative-assets/s-migr/ul/g/b5/87/ensemble-learning-stacking.png" width=600>
 
 * **Goal:** Improve accuracy.
 * **Method:**
