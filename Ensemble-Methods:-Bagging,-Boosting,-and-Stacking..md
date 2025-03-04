@@ -7,7 +7,7 @@
 
 ***
 
-[Bagging, boosting, and stacking](https://scikit-learn.org/stable/modules/ensemble.html#) are ensemble learning techniques in machine learning that combine the predictions of multiple base models to improve the overall performance compared to a single model. 
+[Bagging, boosting, and stacking](https://scikit-learn.org/stable/modules/ensemble.html#) are [ensemble learning techniques](https://en.wikipedia.org/wiki/Ensemble_learning) in machine learning that combine the predictions of multiple base models to improve the overall performance compared to a single model. 
 
 However, they achieve this goal through different approaches:
 
@@ -16,16 +16,16 @@ However, they achieve this goal through different approaches:
 * **Goal:** Reduce the [variance](https://en.wikipedia.org/wiki/Variance) of the model.
 * **Method:**
     * Creates multiple subsets of the training data with replacement ([bootstrap sampling](https://en.wikipedia.org/wiki/Bootstrapping_(statistics))).
-    * Trains multiple models (usually the same type, called "weak learners") on each subset independently.
+    * Train multiple models (usually the same type, called "weak learners") on each subset independently.
     * Combines the predictions of all models using simple averaging ([regression](https://en.wikipedia.org/wiki/Regression_analysis)) or majority vote ([classification](https://en.wikipedia.org/wiki/Statistical_classification)).
 
-There is a collection of model base algorithms that can be used for bagging:
+There is a collection of model-based algorithms that can be used for bagging:
 
 * [Decision Trees](https://en.wikipedia.org/wiki/Decision_tree): Bagging is most commonly used with decision trees because they are prone to high variance. By training multiple decision trees on different data subsets, bagging reduces the overall variance and improves the model's robustness. This combination is a [Random Forest](https://en.wikipedia.org/wiki/Random_forest), a powerful and popular ensemble learning method.
 * [K-Nearest Neighbors (KNN)](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm): Bagging can also be beneficial for KNN as it can help reduce the sensitivity to noisy data points and improve the overall performance.
 * [Support Vector Machines (SVM)](https://en.wikipedia.org/wiki/Support_vector_machine): While less common, bagging can also be applied to SVMs, particularly for multi-class classification problems.
 
-It's important to remember that bagging is not limited to these specific algorithms. Any machine learning algorithm can be used within the bagging framework, as long as it can be trained independently on different data subsets. However, the effectiveness of bagging will depend on the characteristics of the chosen algorithm and the specific problem being addressed.
+It's important to remember that bagging is not limited to these specific algorithms. Any machine learning algorithm can be used within the bagging framework as long as it can be trained independently on different data subsets. However, the effectiveness of bagging will depend on the characteristics of the chosen algorithm and the specific problem being addressed.
 
 **Scikit-learn example, using [BaggingClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.BaggingClassifier.html)**:
 
@@ -46,7 +46,7 @@ bagging_model.fit(X_train, y_train)
 predictions = bagging_model.predict(X_test)
 ```
 
-Similarly, there is a [BaggingRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.BaggingRegressor.html#sklearn.ensemble.BaggingRegressor), which is an ensemble meta-estimator that fits base regressors each on random subsets of the original dataset and then aggregate their predictions (either by voting or by averaging) to form a final prediction. ([See example](https://scikit-learn.org/stable/auto_examples/ensemble/plot_bias_variance.html#sphx-glr-auto-examples-ensemble-plot-bias-variance-py)).
+Similarly, there is a [BaggingRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.BaggingRegressor.html#sklearn.ensemble.BaggingRegressor), which is an ensemble meta-estimator that fits base regressors on random subsets of the original dataset and then aggregates their predictions (either by voting or by averaging) to form a final prediction. ([See example](https://scikit-learn.org/stable/auto_examples/ensemble/plot_bias_variance.html#sphx-glr-auto-examples-ensemble-plot-bias-variance-py)).
 
 ***
 
@@ -83,7 +83,7 @@ boosting_model.fit(X_train, y_train)
 # Make predictions using the ensemble
 predictions = boosting_model.predict(X_test)
 ```
-There is the corresponding [AdaBoostRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostRegressor.html#), that begins by fitting a regressor on the original dataset and then fits additional copies of the regressor on the same dataset but where the weights of instances are adjusted according to the error of the current prediction. ([See example](https://scikit-learn.org/stable/auto_examples/ensemble/plot_adaboost_regression.html#sphx-glr-auto-examples-ensemble-plot-adaboost-regression-py)).
+There is the corresponding [AdaBoostRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.AdaBoostRegressor.html#) that begins by fitting a regressor on the original dataset and then fits additional copies of the regressor on the same dataset, but where the weights of instances are adjusted according to the error of the current prediction. ([See example](https://scikit-learn.org/stable/auto_examples/ensemble/plot_adaboost_regression.html#sphx-glr-auto-examples-ensemble-plot-adaboost-regression-py)).
 
 ***
 
@@ -120,7 +120,7 @@ y_pred = ensemble.predict(X_test)
 ```
 Correspondingly, there is a [Voting Regressor](https://scikit-learn.org/stable/modules/ensemble.html#voting-regressor), which combines conceptually different machine learning regressors and returns the average predicted values.
 
-[Stacked generalization](https://scikit-learn.org/stable/modules/ensemble.html#stacked-generalization) is a method for combining estimators to reduce their biases. The [StackingClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.StackingClassifier.html#sklearn.ensemble.StackingClassifier) and [StackingRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.StackingRegressor.html#sklearn.ensemble.StackingRegressor) provide such strategies which can be applied to classification and regression problems.
+[Stacked generalization](https://scikit-learn.org/stable/modules/ensemble.html#stacked-generalization) is a method for combining estimators to reduce their [biases](https://en.wikipedia.org/wiki/Bias_(statistics)). The [StackingClassifier](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.StackingClassifier.html#sklearn.ensemble.StackingClassifier) and [StackingRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.StackingRegressor.html#sklearn.ensemble.StackingRegressor) provide such strategies which can be applied to classification and regression problems.
 
 ***
 
@@ -143,8 +143,15 @@ Choosing between bagging, boosting, or stacking depends on the specific problem 
 
 ***
 
+## References
+
+* [What is ensemble learning?](https://www.ibm.com/think/topics/ensemble-learning?mhsrc=ibmsearch_a&mhq=ensemble%20model%20aggregation%20using%20a). IBM. 
+
+
+***
+
 Created: 02/17/2024 (C. Lizárraga); 
-Last update: 02/22/2024 (C. Lizárraga)
+Last update: 03/04/2025 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
