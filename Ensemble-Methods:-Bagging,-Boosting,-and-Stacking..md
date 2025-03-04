@@ -152,7 +152,8 @@ Choosing between bagging, boosting, or stacking depends on the specific problem 
 ## References
 
 * [What is ensemble learning?](https://www.ibm.com/think/topics/ensemble-learning?mhsrc=ibmsearch_a&mhq=ensemble%20model%20aggregation%20using%20a). IBM. 
-
+* [Ensemble Methods](https://scikit-learn.org/stable/auto_examples/ensemble/index.html). Scikit-learn. 
+* [Ensembles: Gradient boosting, random forests, bagging, voting, stacking](https://scikit-learn.org/stable/modules/ensemble.html#). Scikit-learn.
 
 ***
 
