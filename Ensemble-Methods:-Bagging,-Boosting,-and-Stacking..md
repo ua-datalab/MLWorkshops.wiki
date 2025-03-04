@@ -13,7 +13,7 @@ However, they achieve this goal through different approaches:
 
 :one: **[Bagging (Bootstrap Aggregating)](https://en.wikipedia.org/wiki/Bootstrap_aggregating):**
 
-<img src="https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/creative-assets/s-migr/ul/g/4b/c9/ensemble-learning-bagging.png" width=600">
+<img src="https://www.ibm.com/content/dam/connectedassets-adobe-cms/worldwide-content/creative-assets/s-migr/ul/g/4b/c9/ensemble-learning-bagging.png" width=600>
 
 * **Goal:** Reduce the [variance](https://en.wikipedia.org/wiki/Variance) of the model.
 * **Method:**
