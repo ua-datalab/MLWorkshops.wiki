@@ -33,9 +33,9 @@ All goals can be described by the maximization of the expected cumulative reward
 
 ### Example
 
-<img src="https://media.licdn.com/dms/image/D4D12AQFKBKw4-fyGeg/article-cover_image-shrink_720_1280/0/1703693644478?e=1715817600&v=beta&t=FXqScVNCczZUV5MoL9WDY2mDaqgh9MvdKzb3DjNC4mM" width=640>
+<img src="https://www.mathworks.com/discovery/reinforcement-learning/_jcr_content/mainParsys3/discoverysubsection_603098216/mainParsys3/image.adapt.full.medium.png/1724847000082.png" width=640>
 
-In an example of training a dog to fetch a ball, the dog is the [agent](https://en.wikipedia.org/wiki/Agent-based_model) and its movements are the actions, while the environment includes the ground, person, and ball. The dog perceives the reward (a treat) in response to its action. [Reinforcement Learning (RL)](https://en.wikipedia.org/wiki/Reinforcement_learning) is a goal-directed learning and decision-making process through environmental interaction. The agent senses the environment's state and performs actions that lead to a change in the state and ideally generate a reward.
+In an example of training a dog to fetch a stick, the dog is the [agent](https://en.wikipedia.org/wiki/Agent-based_model) and its movements are the actions, while the environment includes the ground, person, and stick. The dog perceives the reward (a treat) in response to its action. [Reinforcement Learning (RL)](https://en.wikipedia.org/wiki/Reinforcement_learning) is a goal-directed learning and decision-making process through environmental interaction. The agent senses the environment's state and performs actions that lead to a change in the state and ideally generate a reward.
 
 In RL, we assume the environment's state follows the [Markov property](https://en.wikipedia.org/wiki/Markov_decision_process), meaning each state depends solely on the previous state, action taken, and corresponding reward.
 
