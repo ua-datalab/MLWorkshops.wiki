@@ -247,7 +247,7 @@ Choosing between bagging, boosting, or stacking depends on the specific problem 
 ***
 
 Created: 02/17/2024 (C. Lizárraga); 
-Last update: 03/04/2025 (C. Lizárraga)
+Last update: 03/18/2025 (C. Lizárraga)
 
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
